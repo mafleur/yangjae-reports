@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>시황 리포트 · 2026-12-15</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#fff;--fg:#1c1c1a;--muted:#6b6b66;--line:#e3e3df;
+--accent:#2f6f4f;--accent-soft:#e8f1ec;--code:#f3f3f0;
+--pos:#1a7d4f;--neg:#c2402c;--hl:#fff3b8;--hl-fg:#3d3200;
+--danger:#c2402c;--danger-bg:#fdf1ee;--key:#2f6f4f;--key-bg:#eef5f1;
+--info:#5a6b86;--info-bg:#f0f3f8;--sec:#f5f5f3}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--panel:#1c1c1b;--fg:#e8e8e4;
+--muted:#9a9a93;--line:#2e2e2b;--accent:#7dc4a0;--accent-soft:#1e2a24;--code:#232322;
+--pos:#5fcf98;--neg:#f08b76;--hl:#4a3f10;--hl-fg:#ffe8a3;
+--danger:#f08b76;--danger-bg:#2b1c18;--key:#7dc4a0;--key-bg:#18241e;
+--info:#9db1d0;--info-bg:#1a1e26;--sec:#1a1a19}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;
+-webkit-text-size-adjust:100%}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 80px}
+a{color:var(--accent)}
+header.site{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
+header.site h1{font-size:19px;margin:0;letter-spacing:-.01em}
+header.site .sub{color:var(--muted);font-size:13px}
+.back{font-size:13px;text-decoration:none}
+.meta{color:var(--muted);font-size:13px;margin:0 0 18px}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);
+border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;margin-right:8px}
+h1.title{font-size:22px;line-height:1.3;margin:0 0 6px;letter-spacing:-.02em}
+.lede{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+border-radius:6px;padding:14px 16px;margin:0 0 22px;font-size:15px;font-weight:500}
+.lede .lbl{display:block;color:var(--muted);font-size:11px;font-weight:700;
+letter-spacing:.09em;text-transform:uppercase;margin-bottom:5px}
+h2{font-size:20px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:20px 0 8px}
+h4{font-size:15px;margin:20px 0 6px;color:var(--muted)}
+p{margin:0 0 12px}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin-bottom:5px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+figure{margin:20px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{color:var(--muted);font-size:13px;margin-top:7px;text-align:center}
+.table-wrap{overflow-x:auto;margin:0 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600}
+.missing{color:#b4553c;font-size:14px}
+.note{color:var(--muted);font-size:12px;line-height:1.55;margin:-2px 0 14px;opacity:.78}
+.sec{background:var(--sec);border-radius:6px;padding:2px 14px 6px;margin:0 0 12px}
+.sec>h2:first-child,.sec>h3:first-child{margin-top:12px}
+.gloss{background:var(--sec);border-radius:6px;padding:10px 14px;margin:0 0 12px}
+.gloss .note{margin:0 0 4px}
+.gloss .note:last-child{margin-bottom:0}
+.rr{font-size:1.06em;font-weight:800;font-variant-numeric:tabular-nums;
+white-space:nowrap;padding:1px 6px;border-radius:5px;
+color:var(--pos);background:var(--key-bg);box-shadow:inset 0 0 0 1px var(--pos)}
+.rr.low{color:var(--neg);background:var(--danger-bg);box-shadow:inset 0 0 0 1px var(--neg)}
+.pos{color:var(--pos);font-weight:600;font-variant-numeric:tabular-nums}
+.neg{color:var(--neg);font-weight:600;font-variant-numeric:tabular-nums}
+mark{background:var(--hl);color:var(--hl-fg);padding:0 3px;border-radius:3px}
+td strong,th strong{font-weight:700}
+.callout{border:1px solid var(--line);border-left:4px solid var(--info);
+background:var(--info-bg);border-radius:6px;padding:12px 15px;margin:0 0 18px}
+.callout .ct{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;
+text-transform:uppercase;color:var(--info);margin-bottom:6px}
+.callout p{margin:0 0 7px;font-size:14px}
+.callout p:last-child{margin-bottom:0}
+.callout.danger{border-left-color:var(--danger);background:var(--danger-bg)}
+.callout.danger .ct{color:var(--danger)}
+.callout.key{border-left-color:var(--key);background:var(--key-bg)}
+.callout.key .ct{color:var(--key)}
+.dl{display:inline-block;font-size:13px;text-decoration:none;border:1px solid var(--line);
+border-radius:6px;padding:6px 12px;margin-top:8px}
+.warn{background:var(--accent-soft);border:1px solid var(--line);border-radius:6px;
+padding:10px 14px;font-size:13px;color:var(--muted);margin:0 0 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters input{flex:1;min-width:160px;padding:8px 12px;border:1px solid var(--line);
+border-radius:6px;background:var(--panel);color:var(--fg);font-size:14px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);
+border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);
+border-color:var(--accent);font-weight:600}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:15px 17px;margin-bottom:11px;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--accent)}
+.card h2{font-size:17px;margin:0 0 5px;border:0;padding:0}
+.card .sum{color:var(--muted);font-size:14px;margin:0}
+.card .row{display:flex;align-items:center;gap:8px;margin-bottom:7px;flex-wrap:wrap}
+.card time{color:var(--muted);font-size:12px}
+.empty{color:var(--muted);text-align:center;padding:40px 0;font-size:14px}
+footer{color:var(--muted);font-size:12px;margin-top:44px;padding-top:14px;
+border-top:1px solid var(--line)}
+
+:root{--v-up:#1a7d4f;--v-trigger:#2f6f4f;--v-now:#1c1c1a;--v-down:#c98a2e;
+--v-buy:#3b74c4;--v-cancel:#c2402c;--v-bandup:rgba(26,125,79,.07);
+--v-banddn:rgba(194,64,44,.07);--v-fib:#7b55b8}
+@media (prefers-color-scheme:dark){:root{--v-up:#5fcf98;--v-trigger:#7dc4a0;
+--v-now:#e8e8e4;--v-down:#e0ac57;--v-buy:#6f9fe0;--v-cancel:#f08b76;
+--v-bandup:rgba(95,207,152,.09);--v-banddn:rgba(240,139,118,.09);--v-fib:#b79ae6}}
+.viz{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:14px 16px 12px;margin:0 0 16px}
+.viz .v-h{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.viz svg{width:100%;height:auto;display:block;overflow:visible}
+.viz.rail svg{max-width:700px}
+.v-scroll{overflow-x:auto}
+.v-rail{stroke:var(--line);stroke-width:2}
+.v-lead{fill:none;stroke:var(--line);stroke-width:1.1}
+.v-lead.ev{opacity:.7}
+.v-band.up{fill:var(--v-bandup)}
+.v-band.dn{fill:var(--v-banddn)}
+.v-nowline{stroke:var(--v-now);stroke-width:1;stroke-dasharray:2 4;opacity:.4}
+.v-dot{stroke:var(--panel);stroke-width:2}
+.v-dot.now{stroke-width:3}
+.v-ev{stroke:var(--muted);stroke-width:2;opacity:.75}
+.v-ev.calc{stroke-dasharray:3 2.5;opacity:.6}
+.v-ev.fib{stroke:var(--v-fib);stroke-dasharray:3 2.5;opacity:1}
+.v-evlab{font-size:11px;fill:var(--muted)}
+.v-evlab.fib .v-evname{fill:var(--v-fib);font-weight:600}
+.v-evnum{font-variant-numeric:tabular-nums;font-weight:700;fill:var(--fg);opacity:.75}
+.v-evbasis{font-size:9.5px;fill:var(--muted);opacity:.85}
+.halo{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.v-tag{font-size:12.5px;font-weight:700}
+.v-tag.now{fill:var(--fg)}
+.v-price{font-size:15px;font-weight:700;fill:var(--fg);font-variant-numeric:tabular-nums}
+.v-price.now{font-weight:800}
+.v-dist{font-size:11.5px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.v-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11px;color:var(--muted);
+margin:8px 0 0;line-height:1.5}
+.v-key{display:inline-flex;align-items:center;gap:5px}
+.v-key i{display:inline-block;width:16px;border-top:2px solid var(--muted);opacity:.75}
+.v-key.calc i{border-top-style:dashed}
+.v-key.fib i{border-top:2px dashed var(--v-fib);opacity:1}
+.v-key.fib{color:var(--v-fib)}
+.v-why{list-style:none;margin:9px 0 0;padding:9px 0 0;border-top:1px solid var(--line)}
+.v-why li{position:relative;padding-left:15px;margin-bottom:4px;font-size:12.5px;
+line-height:1.5;color:var(--muted)}
+.v-why li i{position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%}
+.v-why li b{color:var(--fg);font-weight:700;font-variant-numeric:tabular-nums}
+.v-brow{display:grid;grid-template-columns:150px 1fr 88px;gap:8px;align-items:center;
+margin-bottom:5px}
+.v-blab{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v-btrack{position:relative;height:17px;background:var(--code);border-radius:3px}
+.v-bzero{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--line)}
+.v-bar{position:absolute;top:3px;bottom:3px;border-radius:2px}
+.v-bar.pos{background:var(--pos)}
+.v-bar.neg{background:var(--neg)}
+.v-bval{font-size:13px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.v-bval.pos{color:var(--pos)}
+.v-bval.neg{color:var(--neg)}
+.v-bnote{grid-column:2/4;font-size:11px;color:var(--muted);margin:-3px 0 5px}
+.v-grow{display:grid;grid-template-columns:96px 1fr 152px;gap:10px;align-items:center;
+margin-bottom:9px}
+.v-glab{font-size:13px}
+.v-gtrack{position:relative;height:9px;border-radius:5px;
+background:linear-gradient(90deg,var(--neg) 0%,#c98a2e 34%,var(--muted) 50%,
+#6f9f5a 66%,var(--pos) 100%);opacity:.9}
+.v-gmove{position:absolute;top:-3px;height:15px;background:var(--fg);opacity:.16;
+border-radius:3px}
+.v-gprev{position:absolute;top:-1px;width:11px;height:11px;margin-left:-5px;
+border-radius:50%;border:2px solid var(--muted);background:var(--panel);opacity:.85}
+.v-gcur{position:absolute;top:-5px;width:19px;height:19px;margin-left:-9px;
+border-radius:50%;border:3px solid var(--fg);background:var(--panel)}
+.v-gnote{font-size:11px;color:var(--muted);margin:-4px 0 6px 106px}
+.v-gval{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-gval b{color:var(--fg);font-size:15px;margin-right:3px}
+.v-chead{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.v-cscore{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-cscore b{font-size:20px;color:var(--fg);font-weight:800}
+.v-cbar{height:5px;border-radius:3px;background:var(--code);overflow:hidden;margin:2px 0 10px}
+.v-cbar span{display:block;height:100%;background:var(--pos);border-radius:3px}
+.v-clist{list-style:none;margin:0;padding:0;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:2px 16px}
+.v-clist li{display:grid;grid-template-columns:13px 1fr auto;gap:7px;align-items:baseline;
+padding:3px 0;font-size:13px}
+.v-cmark{width:9px;height:9px;border-radius:50%;align-self:center}
+.v-clist li.ok .v-cmark{background:var(--pos)}
+.v-clist li.no .v-cmark{background:var(--neg)}
+.v-clist li.na .v-cmark{background:var(--line);box-shadow:inset 0 0 0 1px var(--muted)}
+.v-clist li.na{opacity:.6}
+.v-cname{color:var(--fg)}
+.v-clist li.no .v-cname{font-weight:700;color:var(--neg)}
+.v-cval{color:var(--muted);font-variant-numeric:tabular-nums;font-size:12px}
+.v-cwant{grid-column:2/4;color:var(--muted);font-size:11px;margin:-2px 0 2px}
+.v-cfail{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);
+font-size:12.5px;color:var(--neg);font-weight:600}
+.v-gleg{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);
+margin:2px 0 0 106px;max-width:calc(100% - 258px)}
+@media (max-width:620px){
+.viz.rail svg{min-width:540px;direction:ltr}
+.v-scroll{direction:rtl}
+.v-brow{grid-template-columns:104px 1fr 72px}
+.v-grow{grid-template-columns:78px 1fr 118px}
+.v-gleg{margin-left:88px;max-width:calc(100% - 196px)}
+.v-gnote{margin-left:88px}}
+</style>
+</head><body><div class="wrap"><header class="site"><a class="back" href="../../index.html">← 전체 리포트</a></header>
+<p class="meta"><span class="badge">시황</span>2026-12-15 16:04</p>
+<h1 class="title">시황 리포트 · 2026-12-15</h1>
+<div class="lede"><span class="lbl">한 줄 결론</span>국면: 코스피 200일선 6,506 아래 46세션째(10/13 이탈, 10거래일 안 회복 없음 → 1996년 이후 같은 갈래 8건의 60거래일 최저 종가 중앙값 <span class="neg">-8.0%</span>) · 고점 9,115→저점 4,698 하락분 되돌림 7.1%(직전 9.8%).; 코스피 5,010(<span class="neg">-2.36%</span>) 마감, 장중 저가 4,900 → 5,000에서 1차 분할 매수(계좌 2%) 체결. 종가로는 5,000을 10포인트 차로 지킴. 기준선은 직전과 같음: 일봉 종가 5,200 회복 시 도착지 5,320 / 일봉 종가 5,000 하회 시 4,800~4,911 구간. 남은 매수는 장중 4,853에 2차(계좌 2%). 일봉 종가 4,587 하회 시 체결분 전량 매도 (분할 매수 취소). 새 ETF 스윙 계획 없음(코스피 200일선 아래).</div>
+<aside class="callout danger"><span class="ct">손절·무효화 기준</span><p>4,587(11/23 저가) 일봉 종가 하회 시 다음 세션 시가에 분할 매수 체결분 전량 매도 (분할 매수 취소).</p><p>4,587에서 매도하면 지금 체결분(계좌 2.5%) 기준 계좌 <span class="neg">-0.19%</span>, 2차까지 체결된 뒤면 계좌 <span class="neg">-0.30%</span>. 갭 하락 출발이면 더 커짐.</p><p>일봉 종가로만 판단 — 장중에 잠깐 4,587 아래로 내려가도 매도하지 않음.</p></aside>
+<section class="sec">
+<h3>직전 브리핑(2026-12-15 장전) 판정</h3>
+<div class="table-wrap"><table><thead><tr><th>가격</th><th>판정 방식</th><th>결과</th></tr></thead><tbody><tr><td>기준선 5,200</td><td>일봉 종가 상회</td><td>미충족 · 고가 5,105, 종가 5,010</td></tr><tr><td>도착지 5,320</td><td>장중 고가 도달</td><td>미충족 · 고가 5,105</td></tr><tr><td>다음 지지 5,000</td><td>일봉 종가 하회</td><td>미충족 · 종가 5,010, 남은 거리 하루 변동폭의 0.04배</td></tr><tr><td>분할 매수 1차 5,000</td><td>장중 저가 도달</td><td><strong>충족</strong> · 저가 4,900, 체결 5,000</td></tr><tr><td>분할 매수 2차 4,853</td><td>장중 저가 도달</td><td>미체결 · 저가 4,900, 47포인트 위에서 멈춤</td></tr><tr><td>취소선 4,587</td><td>일봉 종가 하회</td><td>미충족</td></tr></tbody></table></div>
+<ul><li>시가 5,105 갭 하락 출발 → 장중 4,900 → 5,010 마감. 시가가 거의 그날 고가(5,105).</li><li>못 지키면 갈 곳(4,800~4,911): 장중 저가 4,900으로 구간 위쪽에 닿은 뒤 되돌아옴. 종가로는 5,000을 잃지 않아 하방 조건은 미충족.</li><li>직전 계획 그대로 유지. 1차만 체결로 빠지고 기준선·도착지·다음 지지·2차·취소선 숫자는 모두 같음.</li></ul>
+</section>
+<section class="sec">
+<h3>과거 국면 대조</h3>
+<p class="note">출발점: 아하도(@nandeyare)의 관찰을 지수 일봉으로 다시 잰 값</p>
+<ul><li>월봉: 12월 봉 진행 중, 음봉(시가 5,275 → 5,010, 고가 5,683·저가 4,900). 5개월선 5,924 대비 <span class="neg">-15.43%</span>로 이미 그 아래. 12월 종가가 같으면 다음 달 5개월선 5,562.</li><li>주봉: 이번 주 봉 진행 중, 음봉(시가 5,163 → 5,010). 저가 4,900으로 5주선 5,020에 닿음(직전 브리핑까지는 닿지 않은 상태), 지금 <span class="neg">-0.20%</span>. 다음 주 종가가 같으면 5주선 5,048.</li><li>200일선: 10/13 이탈(이탈 직후 연속 하락 3일), 10거래일 안 회복 없음 → 1996년 이후 추세 안 첫 이탈 26건 중 회복 없음 8건, 60거래일 최저 종가 중앙값 <span class="neg">-8.0%</span>. 이탈일 종가 6,035 뒤 최저 종가 4,698은 이미 이 중앙값을 넘음, 측정 창은 15세션 남음.</li><li>반등: 하락분의 7.1% 되돌림, 절반 되돌림 가격 6,906. 이만큼 처음 되돌린 반등이 최종 저점에서 나온 경우 14건 중 3건(21.4%) → 바닥 확인 근거로 약함.</li></ul>
+</section>
+<section class="sec">
+<h3>지수 계획</h3>
+<ul><li>경로를 말할 근거가 없어 방향은 말하지 않음 → 기준선과 두 갈래만 냄. 1차 체결 뒤 5,010에서 더 사지 않음, 다음 매수는 4,853.</li></ul>
+<div class="viz rail"><div class="v-h">코스피 (^KS11) · 12/15 종가 5,010 · 하루 변동폭 233</div><div class="v-scroll"><svg viewBox="0 8 620 430" role="img" aria-label="코스피 (^KS11) · 12/15 종가 5,010 · 하루 변동폭 233 가격 레일"><rect x="0" y="10" width="620" rx="6" height="77.8" class="v-band up"/><rect x="0" y="197.5" width="620" rx="6" height="238.5" class="v-band dn"/><line x1="0" y1="192.0" x2="330" y2="192.0" class="v-nowline"/><line x1="498" y1="192.0" x2="620" y2="192.0" class="v-nowline"/><line x1="330" y1="10" x2="330" y2="435.9677419354839" class="v-rail"/><line x1="314" y1="22.0" x2="327" y2="22.0" class="v-ev real"/><line x1="295" y1="22.0" x2="312" y2="22.0" class="v-lead ev"/><text x="290" y="25.5" text-anchor="end" class="v-evlab real"><tspan class="v-evname">주요 지지·저항 (7번 반응, 저항이던 가격이 지지로 바뀜)</tspan> <tspan class="v-evnum">5,320</tspan></text><line x1="314" y1="84.0" x2="327" y2="84.0" class="v-ev fib"/><line x1="295" y1="84.0" x2="312" y2="84.0" class="v-lead ev"/><text x="290" y="87.5" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">피보나치 23.6% 되돌림</tspan> <tspan class="v-evnum">5,207</tspan></text><text x="290" y="99.5" text-anchor="end" class="v-evbasis">일봉 08/18 7,217→11/23 4,587 하락폭</text><line x1="314" y1="89.5" x2="327" y2="89.5" class="v-ev calc"/><path d="M 295 114.0 H 301 L 306 89.5 H 312" class="v-lead ev"/><text x="290" y="117.5" text-anchor="end" class="v-evlab calc"><tspan class="v-evname">20일선</tspan> <tspan class="v-evnum">5,197</tspan></text><line x1="314" y1="169.5" x2="327" y2="169.5" class="v-ev real"/><line x1="295" y1="169.5" x2="312" y2="169.5" class="v-lead ev"/><text x="290" y="173.0" text-anchor="end" class="v-evlab real"><tspan class="v-evname">주요 지지·저항 (6번 반응)</tspan> <tspan class="v-evnum">5,051</tspan></text><line x1="314" y1="186.5" x2="327" y2="186.5" class="v-ev calc"/><line x1="295" y1="186.5" x2="312" y2="186.5" class="v-lead ev"/><text x="290" y="190.0" text-anchor="end" class="v-evlab calc"><tspan class="v-evname">5주선</tspan> <tspan class="v-evnum">5,020</tspan></text><line x1="314" y1="194.7" x2="327" y2="194.7" class="v-ev fib"/><path d="M 295 203.5 H 301 L 306 194.7 H 312" class="v-lead ev"/><text x="290" y="207.0" text-anchor="end" class="v-evlab fib halo"><tspan class="v-evname">피보나치 61.8% 되돌림</tspan> <tspan class="v-evnum">5,005</tspan></text><text x="290" y="219.0" text-anchor="end" class="v-evbasis">일봉 11/23 4,587→12/04 5,683 상승폭</text><line x1="314" y1="246.3" x2="327" y2="246.3" class="v-ev real"/><line x1="295" y1="246.3" x2="312" y2="246.3" class="v-lead ev"/><text x="290" y="249.8" text-anchor="end" class="v-evlab real"><tspan class="v-evname">11/6 스윙 저점</tspan> <tspan class="v-evnum">4,911</tspan></text><line x1="314" y1="281.4" x2="327" y2="281.4" class="v-ev real"/><line x1="295" y1="281.4" x2="312" y2="281.4" class="v-lead ev"/><text x="290" y="284.9" text-anchor="end" class="v-evlab real"><tspan class="v-evname">180일 박스 하단</tspan> <tspan class="v-evnum">4,847</tspan></text><line x1="314" y1="295.6" x2="327" y2="295.6" class="v-ev fib"/><path d="M 295 298.4 H 301 L 306 295.6 H 312" class="v-lead ev"/><text x="290" y="301.9" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">피보나치 78.6% 되돌림</tspan> <tspan class="v-evnum">4,821</tspan></text><text x="290" y="313.9" text-anchor="end" class="v-evbasis">일봉 11/23 4,587→12/04 5,683 상승폭</text><line x1="314" y1="424.0" x2="327" y2="424.0" class="v-ev real"/><line x1="295" y1="424.0" x2="312" y2="424.0" class="v-lead ev"/><text x="290" y="427.5" text-anchor="end" class="v-evlab real"><tspan class="v-evname">11/23 스윙 저점</tspan> <tspan class="v-evnum">4,587</tspan></text><line x1="330" y1="22.0" x2="350" y2="22.0" class="v-lead"/><circle cx="330" cy="22.0" r="5" fill="var(--v-up)" class="v-dot"/><text x="356" y="27.0" fill="var(--v-up)" class="v-tag">도착지</text><text x="478" y="27.0" text-anchor="end" class="v-price">5,320</text><text x="544" y="27.0" text-anchor="end" class="v-dist">+310</text><text x="598" y="27.0" text-anchor="end" class="v-dist">1.33배</text><line x1="330" y1="87.8" x2="350" y2="87.8" class="v-lead"/><circle cx="330" cy="87.8" r="5" fill="var(--v-trigger)" class="v-dot"/><text x="356" y="92.8" fill="var(--v-trigger)" class="v-tag">기준선</text><text x="478" y="92.8" text-anchor="end" class="v-price">5,200</text><text x="544" y="92.8" text-anchor="end" class="v-dist">+190</text><text x="598" y="92.8" text-anchor="end" class="v-dist">0.82배</text><line x1="330" y1="192.0" x2="350" y2="192.0" class="v-lead"/><circle cx="330" cy="192.0" r="7" fill="var(--v-now)" class="v-dot now"/><text x="356" y="197.0" fill="var(--v-now)" class="v-tag now halo">현재</text><text x="478" y="197.0" text-anchor="end" class="v-price now halo">5,010</text><path d="M 330 197.5 H 336 L 346 222.0 H 350" class="v-lead"/><circle cx="330" cy="197.5" r="5" fill="var(--v-down)" class="v-dot"/><text x="356" y="227.0" fill="var(--v-down)" class="v-tag">다음 지지</text><text x="478" y="227.0" text-anchor="end" class="v-price">5,000</text><text x="544" y="227.0" text-anchor="end" class="v-dist">−10</text><text x="598" y="227.0" text-anchor="end" class="v-dist">0.04배</text><line x1="330" y1="278.1" x2="350" y2="278.1" class="v-lead"/><circle cx="330" cy="278.1" r="5" fill="var(--v-buy)" class="v-dot"/><text x="356" y="283.1" fill="var(--v-buy)" class="v-tag">분할 매수 2차</text><text x="478" y="283.1" text-anchor="end" class="v-price">4,853</text><text x="544" y="283.1" text-anchor="end" class="v-dist">−157</text><text x="598" y="283.1" text-anchor="end" class="v-dist">0.67배</text><line x1="330" y1="424.0" x2="350" y2="424.0" class="v-lead"/><circle cx="330" cy="424.0" r="5" fill="var(--v-cancel)" class="v-dot"/><text x="356" y="429.0" fill="var(--v-cancel)" class="v-tag">취소선</text><text x="478" y="429.0" text-anchor="end" class="v-price">4,587</text><text x="544" y="429.0" text-anchor="end" class="v-dist">−423</text><text x="598" y="429.0" text-anchor="end" class="v-dist">1.82배</text></svg></div><div class="v-leg"><span class="v-key real"><i></i>실제로 반응한 자리</span><span class="v-key calc"><i></i>이동평균</span><span class="v-key fib"><i></i>피보나치 계산선</span><span class="v-keytxt">오른쪽 숫자: 현재가와의 거리 · 하루 평균 변동폭의 몇 배인지</span></div><ul class="v-why"><li><i style="background:var(--v-up)"></i><b>도착지 5,320</b> 장중 고가 도달로 판정 · 주요 지지·저항 5,320 (7번 반응, 저항이던 가격이 지지로 바뀐 자리) · 체결분 절반 매도</li><li><i style="background:var(--v-trigger)"></i><b>기준선 5,200</b> <strong>일봉 종가</strong> 상회로 판정 · 라운드 5,200 + 일봉 피보나치 23.6% 되돌림 5,207 + 20일선 5,197</li><li><i style="background:var(--v-now)"></i><b>현재 5,010</b> <span class="neg">-2.36%</span> · 20일선 5,197 아래 · 50일선 5,514 아래 · 상대강도지수 43.6</li><li><i style="background:var(--v-down)"></i><b>다음 지지 5,000</b> <strong>일봉 종가</strong> 하회로 판정 · 못 지키면 4,800~4,911 구간(180일 박스 하단·11/6 스윙 저점)</li><li><i style="background:var(--v-buy)"></i><b>분할 매수 2차 4,853</b> 계좌의 2% · 180일 박스 하단 4,847 + 11/6 스윙 저점 4,911 + 라운드 4,800</li><li><i style="background:var(--v-cancel)"></i><b>취소선 4,587</b> 일봉 종가 하회 시 다음 세션 시가에 체결분 전량 매도 · 전부 체결 시 계좌 <span class="neg">-0.30%</span></li></ul></div>
+<ul><li>기준선 5,200·다음 지지 5,000·2차 4,853 모두 하루 변동폭 233 안쪽 → 한 세션 안에 닿는 거리.</li><li>5,000 자리 근거: 일봉 피보나치 61.8% 되돌림 5,005, 주봉 피보나치 61.8% 되돌림 4,997(2025/04/07 2,285→2026/06/15 9,386 상승폭), 라운드 5,000.</li><li>체결분은 1차 5,000(계좌 2%)과 기존 4,809·4,800 매수분(계좌 0.5%). 도착지 장중 도달 시 절반 매도. 절반은 관행값이며 백테스트로 고른 값 아님.</li><li>나스닥 23,309·S&amp;P 500 6,985(12/14 종가)는 다음 지지 23,220·6,974까지 각각 하루 변동폭의 0.15배·0.08배 → 코스피 계획은 오늘 밤 미국 종가에 종속. 두 지수가 지지를 종가로 잃으면 12/16 코스피 시가가 5,000 아래일 수 있음.</li></ul>
+</section>
+<section class="sec">
+<h3>ETF 스윙</h3>
+<ul><li>등록된 ETF 스윙 계획 없음. 지수가 200일선 아래(6,506 대비 <span class="neg">-22.99%</span>, 10/13부터)라 이번에는 ETF 스윙 계획을 내지 않음(KODEX 200·KODEX 코스닥150·AI전력기기·방산 ETF 구조 판정도 돌리지 않음).</li></ul>
+</section>
+<section class="sec">
+<h3>주도섹터</h3>
+<div class="viz bars"><div class="v-h">한국 섹터 20일 초과수익 (테마형 ETF, 코스피 대비)</div><div class="v-brow"><div class="v-blab">AI전력기기 (0117V0.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:50.00%"></span></div><div class="v-bval pos">+23.54%</div><div class="v-bnote">5일 -0.02 · 1일 +2.80</div></div><div class="v-brow"><div class="v-blab">방산 (449450.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:22.60%"></span></div><div class="v-bval pos">+10.64%</div><div class="v-bnote">5일 +3.77 · 1일 +0.74</div></div><div class="v-brow"><div class="v-blab">증권 (102970.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:21.01%"></span></div><div class="v-bval pos">+9.89%</div><div class="v-bnote">5일 -0.90 · 1일 -1.10</div></div><div class="v-brow"><div class="v-blab">2차전지 (305720.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:19.46%"></span></div><div class="v-bval pos">+9.16%</div><div class="v-bnote">5일 +6.47 · 1일 +1.20</div></div><div class="v-brow"><div class="v-blab">자동차 (091180.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:18.12%"></span></div><div class="v-bval pos">+8.53%</div><div class="v-bnote">5일 +10.09 · 1일 +1.67</div></div><div class="v-brow"><div class="v-blab">인터넷 (365000.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:15.97%"></span></div><div class="v-bval pos">+7.52%</div><div class="v-bnote">5일 +7.02 · 1일 +2.21</div></div><div class="v-brow"><div class="v-blab">조선 (466920.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:12.49%"></span></div><div class="v-bval pos">+5.88%</div><div class="v-bnote">5일 +5.76 · 1일 +1.86</div></div><div class="v-brow"><div class="v-blab">헬스케어 (266420.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:12.34%"></span></div><div class="v-bval pos">+5.81%</div><div class="v-bnote">5일 +6.45 · 1일 +0.30</div></div><div class="v-brow"><div class="v-blab">건설 (117700.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar pos" style="left:50%;width:1.59%"></span></div><div class="v-bval pos">+0.75%</div><div class="v-bnote">5일 +0.96 · 1일 +0.74</div></div><div class="v-brow"><div class="v-blab">반도체 (091160.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar neg" style="right:50%;width:4.69%"></span></div><div class="v-bval neg">−2.21%</div><div class="v-bnote">5일 -0.11 · 1일 +1.64</div></div><div class="v-brow"><div class="v-blab">은행 (091170.KS)</div><div class="v-btrack"><span class="v-bzero"></span><span class="v-bar neg" style="right:50%;width:27.74%"></span></div><div class="v-bval neg">−13.06%</div><div class="v-bnote">5일 -6.81 · 1일 -4.55</div></div></div>
+<ul><li>한국 섹터는 테마형 ETF 기준이라 미국 업종 ETF와 성격이 다름.</li><li>1위 AI전력기기 유지, 2위는 증권에서 방산으로 바뀜(방산 4위 → 2위, 증권 2위 → 3위).</li><li>은행이 -7.54 → -13.06으로 최하위 유지, 1일 초과수익도 -4.55로 가장 약함. 반도체는 -3.58 → -2.21.</li><li>미국(12/14 기준)은 커뮤니케이션(<span class="pos">+7.78%</span>p)·부동산(<span class="pos">+5.76%</span>p) 상위, 에너지(<span class="neg">-2.65%</span>p)·기술(<span class="neg">-2.40%</span>p) 하위.</li></ul>
+</section>
+<section class="sec">
+<h3>핵심 뉴스</h3>
+<ul><li>코스피 장중 5,000 하회에 위험회피, 국고채 금리 일제히 하락(연합뉴스) → 원/달러 1,340원(<span class="pos">+1.26%</span>)으로 원화도 약세. 주식·원화가 함께 밀린 날.</li><li>엔비디아, 미국 수출 규정에 맞춘 중국용 AI 칩 출하 중단(Reuters 단독) → 한국 반도체 ETF는 지수보다 덜 밀림(1일 초과수익 +1.64), 20일로는 -2.21로 여전히 지수에 뒤짐.</li><li>한국은행 &quot;물가 상승률 상당 기간 2% 웃돌 것&quot;(연합뉴스) → 중동전쟁발 비용 상승에 반도체 호황의 수요 압력이 겹친다는 판단. 원화 약세가 겹친 날 나온 발언이며 기준선은 그대로.</li></ul>
+</section>
+<section class="sec">
+<h3>투자심리</h3>
+<div class="viz gauge"><div class="v-h">공포·탐욕 지수 (0~100)</div><div class="v-grow"><div class="v-glab">코스피 (CNN 방식)</div><div class="v-gtrack"><span class="v-gmove" style="left:53.40%;width:1.00%"></span><span class="v-gprev" style="left:54.40%"></span><span class="v-gcur" style="left:53.40%"></span></div><div class="v-gval"><b>53.4</b> 중립 <span class="neg">−1.0</span></div></div><div class="v-gnote">2026-12-15(화) 한국 세션 데이터 기준</div><div class="v-grow"><div class="v-glab">S&amp;P 500 (CNN)</div><div class="v-gtrack"><span class="v-gmove" style="left:23.90%;width:0.00%"></span><span class="v-gprev" style="left:23.90%"></span><span class="v-gcur" style="left:23.90%"></span></div><div class="v-gval"><b>23.9</b> 극단적 공포 <span class="pos">+0.0</span></div></div><div class="v-gnote">2026-12-14(월) 미국 세션 데이터 기준</div><div class="v-gleg"><span>공포</span><span>중립</span><span>탐욕</span></div></div>
+<figure><a href="feargreed_20261215.png" target="_blank" rel="noopener"><img src="feargreed_20261215.png" alt="공포·탐욕 게이지 (2026-12-15)" loading="lazy"></a><figcaption>공포·탐욕 게이지 (2026-12-15)</figcaption></figure>
+<ul><li>코스피: CNN 방식을 한국 데이터로 재구성한 값이며 공식 지수 아님. 일곱 항목 모두 사용. 모멘텀 10.2·주가 폭 45.2가 끌어내리고 변동성 76.6·주가 강도 69.2가 끌어올림(1주 전 52.2, 1개월 전 41.1). 지수 <span class="neg">-2.36%</span>에도 점수는 1.0 하락에 그침.</li><li>S&amp;P 500: CNN 공식값. 모멘텀 1.4·정크본드 수요 5.4·안전자산 수요 8.4가 가장 낮고 변동성 50.0·주가 폭 49.4가 가장 높음(1주 전 29.3, 1개월 전 37.4).</li></ul>
+</section>
+<section class="sec">
+<h3>와이코프 분석</h3>
+<p class="note">와이코프: 큰 손이 물량을 모으는 박스(매집)와 넘기는 박스(분산)를, 박스 안에서 일어난 사건의 순서로 읽는 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉은 11/23 저점부터 바닥 다지기 박스의 첫 단계(A 단계, 하락 멈춤), 주봉은 8월 고점부터의 천장 박스를 아래로 벗어난 단계(E 단계, 하락 추세). 직전과 같은 판정.</p><p>일봉 구도는 종가 4,237 아래 또는 4,587 아래 5봉 초과 시 무산, 주봉 구도는 종가 8,135 위 또는 7,217 위 5봉 초과 시 무산.</p></aside>
+<h4>차트와 선 긋는 방법</h4>
+<figure><a href="KS11_20261215_wyckoff_1d.png" target="_blank" rel="noopener"><img src="KS11_20261215_wyckoff_1d.png" alt="코스피 와이코프 일봉 (2026-12-15)" loading="lazy"></a><figcaption>코스피 와이코프 일봉 (2026-12-15)</figcaption></figure>
+<figure><a href="KS11_20261215_wyckoff_1wk.png" target="_blank" rel="noopener"><img src="KS11_20261215_wyckoff_1wk.png" alt="코스피 와이코프 주봉 (2026-12-15)" loading="lazy"></a><figcaption>코스피 와이코프 주봉 (2026-12-15)</figcaption></figure>
+<ul><li>일봉 박스 아래쪽 4,587 = 11/23 투매 저점(공포 매도가 끝난 자리라 바닥으로 씀), 위쪽 5,683 = 12/4 자동 반등 꼭대기(매도가 마른 뒤 반등이 멈춘 자리라 천장으로 씀).</li><li>주봉 박스 위쪽 7,217 = 8/17 과열 고점(추격 매수가 끝난 자리), 아래쪽 5,306 = 10/19 자동 반락 바닥(첫 하락이 멈춘 자리).</li><li>무산선: 일봉 4,237, 주봉 8,135. 박스 폭 목표(일봉 6,778·주봉 3,395)는 박스 폭만큼 옮긴 관행값이며 이 저장소에서 검증한 값 아님.</li><li>분석 기간: 일봉은 11/23 투매 저점부터 17봉(그 전 바닥 5,263 박스가 11/20에 깨져 새로 잡음), 주봉은 8/17 과열 고점부터 18봉. 고정 기간이 아니라 박스가 시작된 사건부터 잼.</li></ul>
+<h4>국면 분석</h4>
+<div class="table-wrap"><table><thead><tr><th>날짜</th><th>사건</th><th>뜻</th><th>이 날로 본 이유</th></tr></thead><tbody><tr><td>11/23 (일봉)</td><td>투매 저점 4,587</td><td>공포 매도가 몰린 날, 박스 아래쪽</td><td>봉 폭 평균 변동폭의 0.68배·거래량 20봉 평균의 0.93배 → 투매로 보기엔 약함</td></tr><tr><td>12/4 (일봉)</td><td>자동 반등 5,683</td><td>매도가 마르며 튄 반등 꼭대기, 박스 위쪽</td><td>거래량 20봉 평균의 1.14배</td></tr><tr><td>8/17 (주봉)</td><td>과열 고점 7,217</td><td>추격 매수가 몰린 주, 박스 위쪽</td><td>봉 폭 1.02배·거래량 0.53배 → 과열로 보기엔 약함</td></tr><tr><td>10/19 (주봉)</td><td>자동 반락 5,306</td><td>매수가 마르며 밀린 바닥, 박스 아래쪽</td><td>거래량 20봉 평균의 0.74배</td></tr><tr><td>11/2 (주봉)</td><td>약세 이탈 5,060</td><td>박스 아래쪽을 종가로 깬 주</td><td>거래량 20봉 평균의 0.82배</td></tr></tbody></table></div>
+<ul><li>일봉 A 단계(하락 멈춤) → 투매 저점과 자동 반등까지 나옴. 다음에 볼 것: 박스 아래쪽 4,587 근처를 거래량이 줄어든 채 다시 찍는 재시험. 오늘 저가 4,900은 재시험으로 잡히지 않음.</li><li>주봉 E 단계(박스 아래에서 머무는 하락 추세) → 과열 고점·자동 반락·약세 이탈까지 나옴. 다음에 볼 것: 박스 아래쪽 5,306 위로 다시 올라오지 않는지.</li><li>두 시간 단위가 다른 박스를 봄(일봉은 11월 저점 뒤 박스, 주봉은 8월 고점 뒤 박스). 더 큰 흐름은 주봉.</li><li>이 절은 기준선을 옮기는 근거가 아님.</li></ul>
+</section>
+<section class="sec">
+<h3>엘리엇 파동</h3>
+<p class="note">엘리엇 파동: 추세는 다섯 번 오르내리며(1~5파) 진행하고 세 번(A~C파) 되돌린다고 보는 해석 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉·주봉 모두 규칙을 지키는 번호 매김이 여럿이라 하나로 정해지지 않음(일봉 2가지, 주봉 3가지).</p><p>이 저장소 검증(2026-11-02)에서 파동 번호로 앞을 맞히는 우위가 확인되지 않아 해설용으로만 씀.</p></aside>
+<h4>차트와 선 긋는 방법</h4>
+<figure><a href="KS11_20261215_elliott_1d.png" target="_blank" rel="noopener"><img src="KS11_20261215_elliott_1d.png" alt="코스피 엘리엇 일봉 (2026-12-15)" loading="lazy"></a><figcaption>코스피 엘리엇 일봉 (2026-12-15)</figcaption></figure>
+<figure><a href="KS11_20261215_elliott_1wk.png" target="_blank" rel="noopener"><img src="KS11_20261215_elliott_1wk.png" alt="코스피 엘리엇 주봉 (2026-12-15)" loading="lazy"></a><figcaption>코스피 엘리엇 주봉 (2026-12-15)</figcaption></figure>
+<ul><li>종가만으로 꺾인 점을 이은 선. 꺾였다고 보는 크기는 평균 변동폭의 2·3·4배 세 가지이며, 둘 이상에서 같은 번호가 나와야 하나로 정해졌다고 봄.</li><li>숫자는 파동 끝점, 점선은 진행 중인 파동, 색 띠는 그 파동이 관행적으로 멈추는 구간(검증 안 됨), 점선 가로선은 틀리는 선.</li><li>규칙 세 개: 2파는 출발점 아래로 안 감 · 3파는 가장 짧지 않음 · 4파는 1파 구간과 안 겹침 → 틀리는 선이 이 규칙에서 나옴.</li><li>분석 기간: 일봉은 11/25부터, 주봉은 2024/12/16부터(첫 후보의 출발점).</li></ul>
+<h4>국면 분석</h4>
+<ul><li>일봉 후보 1: 상승 다섯 파동 중 2파(11/25 4,698 → 12/3 5,518) → 1파 뒤 되돌림, 관행 구간 5,011~5,108이며 종가 5,010은 그 바로 아래 → 종가 4,698 아래면 틀림(2파가 출발점 아래).</li><li>일봉 후보 2: 하락 다섯 파동 중 4파(6/22 9,115 → 7/30 1파 끝 5,594 → 9/23 7,081 → 11/25 3파 끝 4,698) → 3파 뒤 쉬어 가는 구간, 관행 구간 5,260~5,608 → 종가 5,594 위면 틀림(4파가 1파 구간과 겹침).</li><li>주봉 후보 1: 상승 다섯 파동(2024/12 2,404 → 2026/6 9,052) 뒤 조정의 A파(조정의 첫 하락) → 관행 구간 5,728~6,513, 지금 5,010은 그 아래 → 종가 9,052 위면 틀림.</li><li>주봉 후보 2: 상승 다섯 파동 중 4파(3파 뒤 쉬어 가는 구간) → 관행 구간 6,524~7,490 → 종가 2,655 아래면 틀림. 그 밖에 후보 1개 더 있음.</li><li>검증: 2026-11-02 코스피·S&amp;P 500·나스닥·닛케이 주봉 종가에서 파동 번호가 하나로 정해진 주는 13~20%, 무작위로 고른 같은 폭의 가격 대비 우위는 설정에 따라 들쭉날쭉(z -0.25~1.97), 파동 길이 비율로 끝나는 시점을 맞힌 비율은 무작위와 같음(30.4% 대 30.5%) → 기준선·매수 계획에 쓰지 않음.</li></ul>
+</section>
+<section class="sec">
+<h3>확인 캘린더</h3>
+<div class="table-wrap"><table><thead><tr><th>날짜</th><th>이벤트</th><th>볼 것</th></tr></thead><tbody><tr><td>12/15(화) 밤</td><td>미국 세션</td><td>나스닥 23,220·S&amp;P 500 6,974 종가 → 12/16 코스피 시가</td></tr><tr><td>12/16(수)</td><td>코스피 세션</td><td>일봉 종가 5,000 하회 / 5,200 상회 · 장중 4,853 도달(2차 분할 매수)</td></tr><tr><td>12/17(목) 밤</td><td>미국 신규 실업수당 청구</td><td>11월 고용 -6,000명 뒤 노동시장</td></tr></tbody></table></div>
+<ul><li>한국 기업 실적 일정은 조회 도구에 없음.</li></ul>
+</section>
+<section class="sec">
+<h3>집행</h3>
+<p>1. 매수 쪽: 오늘 5,000에서 1차 분할 매수(계좌 2%) 체결. 남은 매수는 4,853 장중 도달 시 2차 분할 매수(계좌 2%) 하나. 5,000에 다시 닿아도 추가 매수 없음. ETF 스윙은 진입 중·신규 계획 모두 없음. 2. 체결분(5,000 매수분 계좌 2%, 4,809·4,800 매수분 계좌 0.5%): 5,320 장중 도달 시 절반 매도 (도착지 도달), 나머지는 4,587 종가 이탈 시 전량 매도 (분할 매수 취소). 3. 일봉 종가 5,000 하회 시: 매도 없음, 보유분은 그대로 → 4,853에서 2차 대기.</p>
+<p>다음 세션에 볼 것: 12/16 코스피 일봉 종가가 5,000을 지키는지.</p>
+</section>
+<section class="sec">
+<h3>데이터 상태</h3>
+<ul><li>뉴스 원천 중 Yahoo Finance 주요 기사 피드는 비어 있어 나머지 원천만 사용.</li></ul>
+</section>
+<div class="gloss"><p class="note">ATR(하루 평균 변동폭): 최근 14일 동안 하루에 오르내린 폭의 평균.</p><p class="note">상대강도지수(RSI): 최근 14일 오른 폭과 내린 폭의 비율을 0~100으로 나타낸 값.</p><p class="note">20일선·50일선: 최근 가격에 무게를 더 둔 지수이동평균.</p><p class="note">5주선·5개월선: 최근 5개 주봉·월봉 종가의 단순 평균.</p><p class="note">200일선: 최근 200거래일 종가의 단순 평균.</p><p class="note">1일·5일·20일 초과수익: 해당 기간 수익률에서 기준 지수 수익률을 뺀 값.</p><p class="note">피보나치 되돌림: 직전 상승·하락폭의 일정 비율로 계산한 가격선.</p><p class="note">되돌림: 고점→저점 하락분 중 저점 뒤 회복한 비율.</p></div>
+<p><a class="dl" href="report.md">Markdown 원문</a></p></div></body></html>

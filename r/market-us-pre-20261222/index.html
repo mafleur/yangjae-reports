@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>시황 리포트 · 2026-12-22</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#fff;--fg:#1c1c1a;--muted:#6b6b66;--line:#e3e3df;
+--accent:#2f6f4f;--accent-soft:#e8f1ec;--code:#f3f3f0;
+--pos:#1a7d4f;--neg:#c2402c;--hl:#fff3b8;--hl-fg:#3d3200;
+--danger:#c2402c;--danger-bg:#fdf1ee;--key:#2f6f4f;--key-bg:#eef5f1;
+--info:#5a6b86;--info-bg:#f0f3f8;--sec:#f5f5f3}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--panel:#1c1c1b;--fg:#e8e8e4;
+--muted:#9a9a93;--line:#2e2e2b;--accent:#7dc4a0;--accent-soft:#1e2a24;--code:#232322;
+--pos:#5fcf98;--neg:#f08b76;--hl:#4a3f10;--hl-fg:#ffe8a3;
+--danger:#f08b76;--danger-bg:#2b1c18;--key:#7dc4a0;--key-bg:#18241e;
+--info:#9db1d0;--info-bg:#1a1e26;--sec:#1a1a19}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;
+-webkit-text-size-adjust:100%}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 80px}
+a{color:var(--accent)}
+header.site{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
+header.site h1{font-size:19px;margin:0;letter-spacing:-.01em}
+header.site .sub{color:var(--muted);font-size:13px}
+.back{font-size:13px;text-decoration:none}
+.meta{color:var(--muted);font-size:13px;margin:0 0 18px}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);
+border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;margin-right:8px}
+h1.title{font-size:22px;line-height:1.3;margin:0 0 6px;letter-spacing:-.02em}
+.lede{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+border-radius:6px;padding:14px 16px;margin:0 0 22px;font-size:15px;font-weight:500}
+.lede .lbl{display:block;color:var(--muted);font-size:11px;font-weight:700;
+letter-spacing:.09em;text-transform:uppercase;margin-bottom:5px}
+h2{font-size:20px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:20px 0 8px}
+h4{font-size:15px;margin:20px 0 6px;color:var(--muted)}
+p{margin:0 0 12px}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin-bottom:5px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+figure{margin:20px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{color:var(--muted);font-size:13px;margin-top:7px;text-align:center}
+.table-wrap{overflow-x:auto;margin:0 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600}
+.missing{color:#b4553c;font-size:14px}
+.note{color:var(--muted);font-size:12px;line-height:1.55;margin:-2px 0 14px;opacity:.78}
+.sec{background:var(--sec);border-radius:6px;padding:2px 14px 6px;margin:0 0 12px}
+.sec>h2:first-child,.sec>h3:first-child{margin-top:12px}
+.gloss{background:var(--sec);border-radius:6px;padding:10px 14px;margin:0 0 12px}
+.gloss .note{margin:0 0 4px}
+.gloss .note:last-child{margin-bottom:0}
+.rr{font-size:1.06em;font-weight:800;font-variant-numeric:tabular-nums;
+white-space:nowrap;padding:1px 6px;border-radius:5px;
+color:var(--pos);background:var(--key-bg);box-shadow:inset 0 0 0 1px var(--pos)}
+.rr.low{color:var(--neg);background:var(--danger-bg);box-shadow:inset 0 0 0 1px var(--neg)}
+.pos{color:var(--pos);font-weight:600;font-variant-numeric:tabular-nums}
+.neg{color:var(--neg);font-weight:600;font-variant-numeric:tabular-nums}
+mark{background:var(--hl);color:var(--hl-fg);padding:0 3px;border-radius:3px}
+td strong,th strong{font-weight:700}
+.callout{border:1px solid var(--line);border-left:4px solid var(--info);
+background:var(--info-bg);border-radius:6px;padding:12px 15px;margin:0 0 18px}
+.callout .ct{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;
+text-transform:uppercase;color:var(--info);margin-bottom:6px}
+.callout p{margin:0 0 7px;font-size:14px}
+.callout p:last-child{margin-bottom:0}
+.callout.danger{border-left-color:var(--danger);background:var(--danger-bg)}
+.callout.danger .ct{color:var(--danger)}
+.callout.key{border-left-color:var(--key);background:var(--key-bg)}
+.callout.key .ct{color:var(--key)}
+.dl{display:inline-block;font-size:13px;text-decoration:none;border:1px solid var(--line);
+border-radius:6px;padding:6px 12px;margin-top:8px}
+.warn{background:var(--accent-soft);border:1px solid var(--line);border-radius:6px;
+padding:10px 14px;font-size:13px;color:var(--muted);margin:0 0 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters input{flex:1;min-width:160px;padding:8px 12px;border:1px solid var(--line);
+border-radius:6px;background:var(--panel);color:var(--fg);font-size:14px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);
+border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);
+border-color:var(--accent);font-weight:600}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:15px 17px;margin-bottom:11px;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--accent)}
+.card h2{font-size:17px;margin:0 0 5px;border:0;padding:0}
+.card .sum{color:var(--muted);font-size:14px;margin:0}
+.card .row{display:flex;align-items:center;gap:8px;margin-bottom:7px;flex-wrap:wrap}
+.card time{color:var(--muted);font-size:12px}
+.empty{color:var(--muted);text-align:center;padding:40px 0;font-size:14px}
+footer{color:var(--muted);font-size:12px;margin-top:44px;padding-top:14px;
+border-top:1px solid var(--line)}
+
+:root{--v-up:#1a7d4f;--v-trigger:#2f6f4f;--v-now:#1c1c1a;--v-down:#c98a2e;
+--v-buy:#3b74c4;--v-cancel:#c2402c;--v-bandup:rgba(26,125,79,.07);
+--v-banddn:rgba(194,64,44,.07);--v-fib:#7b55b8}
+@media (prefers-color-scheme:dark){:root{--v-up:#5fcf98;--v-trigger:#7dc4a0;
+--v-now:#e8e8e4;--v-down:#e0ac57;--v-buy:#6f9fe0;--v-cancel:#f08b76;
+--v-bandup:rgba(95,207,152,.09);--v-banddn:rgba(240,139,118,.09);--v-fib:#b79ae6}}
+.viz{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:14px 16px 12px;margin:0 0 16px}
+.viz .v-h{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.viz svg{width:100%;height:auto;display:block;overflow:visible}
+.viz.rail svg{max-width:700px}
+.v-scroll{overflow-x:auto}
+.v-rail{stroke:var(--line);stroke-width:2}
+.v-lead{fill:none;stroke:var(--line);stroke-width:1.1}
+.v-lead.ev{opacity:.7}
+.v-band.up{fill:var(--v-bandup)}
+.v-band.dn{fill:var(--v-banddn)}
+.v-nowline{stroke:var(--v-now);stroke-width:1;stroke-dasharray:2 4;opacity:.4}
+.v-dot{stroke:var(--panel);stroke-width:2}
+.v-dot.now{stroke-width:3}
+.v-ev{stroke:var(--muted);stroke-width:2;opacity:.75}
+.v-ev.calc{stroke-dasharray:3 2.5;opacity:.6}
+.v-ev.fib{stroke:var(--v-fib);stroke-dasharray:3 2.5;opacity:1}
+.v-evlab{font-size:11px;fill:var(--muted)}
+.v-evlab.fib .v-evname{fill:var(--v-fib);font-weight:600}
+.v-evnum{font-variant-numeric:tabular-nums;font-weight:700;fill:var(--fg);opacity:.75}
+.v-evbasis{font-size:9.5px;fill:var(--muted);opacity:.85}
+.halo{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.v-tag{font-size:12.5px;font-weight:700}
+.v-tag.now{fill:var(--fg)}
+.v-price{font-size:15px;font-weight:700;fill:var(--fg);font-variant-numeric:tabular-nums}
+.v-price.now{font-weight:800}
+.v-dist{font-size:11.5px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.v-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11px;color:var(--muted);
+margin:8px 0 0;line-height:1.5}
+.v-key{display:inline-flex;align-items:center;gap:5px}
+.v-key i{display:inline-block;width:16px;border-top:2px solid var(--muted);opacity:.75}
+.v-key.calc i{border-top-style:dashed}
+.v-key.fib i{border-top:2px dashed var(--v-fib);opacity:1}
+.v-key.fib{color:var(--v-fib)}
+.v-why{list-style:none;margin:9px 0 0;padding:9px 0 0;border-top:1px solid var(--line)}
+.v-why li{position:relative;padding-left:15px;margin-bottom:4px;font-size:12.5px;
+line-height:1.5;color:var(--muted)}
+.v-why li i{position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%}
+.v-why li b{color:var(--fg);font-weight:700;font-variant-numeric:tabular-nums}
+.v-brow{display:grid;grid-template-columns:150px 1fr 88px;gap:8px;align-items:center;
+margin-bottom:5px}
+.v-blab{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v-btrack{position:relative;height:17px;background:var(--code);border-radius:3px}
+.v-bzero{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--line)}
+.v-bar{position:absolute;top:3px;bottom:3px;border-radius:2px}
+.v-bar.pos{background:var(--pos)}
+.v-bar.neg{background:var(--neg)}
+.v-bval{font-size:13px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.v-bval.pos{color:var(--pos)}
+.v-bval.neg{color:var(--neg)}
+.v-bnote{grid-column:2/4;font-size:11px;color:var(--muted);margin:-3px 0 5px}
+.v-grow{display:grid;grid-template-columns:96px 1fr 152px;gap:10px;align-items:center;
+margin-bottom:9px}
+.v-glab{font-size:13px}
+.v-gtrack{position:relative;height:9px;border-radius:5px;
+background:linear-gradient(90deg,var(--neg) 0%,#c98a2e 34%,var(--muted) 50%,
+#6f9f5a 66%,var(--pos) 100%);opacity:.9}
+.v-gmove{position:absolute;top:-3px;height:15px;background:var(--fg);opacity:.16;
+border-radius:3px}
+.v-gprev{position:absolute;top:-1px;width:11px;height:11px;margin-left:-5px;
+border-radius:50%;border:2px solid var(--muted);background:var(--panel);opacity:.85}
+.v-gcur{position:absolute;top:-5px;width:19px;height:19px;margin-left:-9px;
+border-radius:50%;border:3px solid var(--fg);background:var(--panel)}
+.v-gnote{font-size:11px;color:var(--muted);margin:-4px 0 6px 106px}
+.v-gval{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-gval b{color:var(--fg);font-size:15px;margin-right:3px}
+.v-chead{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.v-cscore{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-cscore b{font-size:20px;color:var(--fg);font-weight:800}
+.v-cbar{height:5px;border-radius:3px;background:var(--code);overflow:hidden;margin:2px 0 10px}
+.v-cbar span{display:block;height:100%;background:var(--pos);border-radius:3px}
+.v-clist{list-style:none;margin:0;padding:0;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:2px 16px}
+.v-clist li{display:grid;grid-template-columns:13px 1fr auto;gap:7px;align-items:baseline;
+padding:3px 0;font-size:13px}
+.v-cmark{width:9px;height:9px;border-radius:50%;align-self:center}
+.v-clist li.ok .v-cmark{background:var(--pos)}
+.v-clist li.no .v-cmark{background:var(--neg)}
+.v-clist li.na .v-cmark{background:var(--line);box-shadow:inset 0 0 0 1px var(--muted)}
+.v-clist li.na{opacity:.6}
+.v-cname{color:var(--fg)}
+.v-clist li.no .v-cname{font-weight:700;color:var(--neg)}
+.v-cval{color:var(--muted);font-variant-numeric:tabular-nums;font-size:12px}
+.v-cwant{grid-column:2/4;color:var(--muted);font-size:11px;margin:-2px 0 2px}
+.v-cfail{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);
+font-size:12.5px;color:var(--neg);font-weight:600}
+.v-gleg{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);
+margin:2px 0 0 106px;max-width:calc(100% - 258px)}
+@media (max-width:620px){
+.viz.rail svg{min-width:540px;direction:ltr}
+.v-scroll{direction:rtl}
+.v-brow{grid-template-columns:104px 1fr 72px}
+.v-grow{grid-template-columns:78px 1fr 118px}
+.v-gleg{margin-left:88px;max-width:calc(100% - 196px)}
+.v-gnote{margin-left:88px}}
+</style>
+</head><body><div class="wrap"><header class="site"><a class="back" href="../../index.html">← 전체 리포트</a></header>
+<p class="meta"><span class="badge">시황</span>2026-12-22 23:04</p>
+<h1 class="title">시황 리포트 · 2026-12-22</h1>
+<div class="lede"><span class="lbl">한 줄 결론</span>국면: S&amp;P 500 200일선 7,382 아래 12세션째(<span class="neg">-0.45%</span>), 나스닥 200일선 25,286 아래 26세션째(<span class="neg">-1.06%</span>) → 둘 다 회복 뒤 재이탈 갈래. 이탈 뒤 60거래일 최저 종가 중앙값은 S&amp;P 500 37건 <span class="neg">-2.6%</span> · 나스닥 21건 <span class="neg">-3.0%</span>인데, 이번엔 이미 <span class="neg">-6.1%</span> · <span class="neg">-7.0%</span>까지 내려감.; 오늘 볼 가격: 나스닥 24,459 일봉 종가 유지 여부 → 지키면 관망, 하회해도 추가 매수 없이 체결분 그대로. S&amp;P 500은 7,100~7,470 사이 마감이면 관망.</div>
+<aside class="callout danger"><span class="ct">손절·무효화 기준</span><p>나스닥 일봉 종가 22,500 하회 → 체결된 두 회차 다음 세션 시가 전량 매도 (분할 매수 취소). 그 가격에서 계좌 <span class="neg">-0.07%</span>.</p><p>S&amp;P 500 일봉 종가 6,695 하회 → 매수 계획 종료, 체결 회차 다음 세션 시가 전량 매도 (분할 매수 취소). 1차만 체결된 지금은 계좌 <span class="neg">-0.06%</span>, 두 회차 물리면 <span class="neg">-0.08%</span>.</p><p>일봉 종가로만 판단 — 장중에 잠깐 밑돌아도 매도하지 않음.</p></aside>
+<section class="sec">
+<h3>오늘의 시나리오</h3>
+<div class="viz rail"><div class="v-h">나스닥 종합 (^IXIC) · 12/21 종가 25,017 · 하루 변동폭 583</div><div class="v-scroll"><svg viewBox="0 8 620 548" role="img" aria-label="나스닥 종합 (^IXIC) · 12/21 종가 25,017 · 하루 변동폭 583 가격 레일"><rect x="0" y="10" width="620" rx="6" height="30.6" class="v-band up"/><rect x="0" y="233.6" width="620" rx="6" height="320.4" class="v-band dn"/><line x1="0" y1="145.7" x2="330" y2="145.7" class="v-nowline"/><line x1="498" y1="145.7" x2="620" y2="145.7" class="v-nowline"/><line x1="330" y1="10" x2="330" y2="554.0" class="v-rail"/><line x1="314" y1="25.6" x2="327" y2="25.6" class="v-ev real"/><line x1="295" y1="25.6" x2="312" y2="25.6" class="v-lead ev"/><text x="290" y="29.1" text-anchor="end" class="v-evlab real"><tspan class="v-evname">주요 저항 (9번 반응, 지지이던 가격이 저항으로 바뀜)</tspan> <tspan class="v-evnum">25,780</tspan></text><line x1="314" y1="103.4" x2="327" y2="103.4" class="v-ev calc"/><line x1="295" y1="103.4" x2="312" y2="103.4" class="v-lead ev"/><text x="290" y="106.9" text-anchor="end" class="v-evlab calc"><tspan class="v-evname">200일선</tspan> <tspan class="v-evnum">25,286</tspan></text><line x1="314" y1="131.3" x2="327" y2="131.3" class="v-ev fib"/><line x1="295" y1="131.3" x2="312" y2="131.3" class="v-lead ev"/><text x="290" y="134.8" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">고점→저점 절반 되돌림</tspan> <tspan class="v-evnum">25,109</tspan></text><text x="290" y="146.8" text-anchor="end" class="v-evbasis halo">10/06 27,600→11/20 22,618 하락폭(종가)</text><line x1="314" y1="181.2" x2="327" y2="181.2" class="v-ev calc"/><line x1="295" y1="181.2" x2="312" y2="181.2" class="v-lead ev"/><text x="290" y="184.7" text-anchor="end" class="v-evlab calc"><tspan class="v-evname">50일선</tspan> <tspan class="v-evnum">24,792</tspan></text><line x1="314" y1="200.5" x2="327" y2="200.5" class="v-ev fib"/><line x1="295" y1="200.5" x2="312" y2="200.5" class="v-lead ev"/><text x="290" y="204.0" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">피보나치 23.6% 되돌림</tspan> <tspan class="v-evnum">24,669</tspan></text><text x="290" y="216.0" text-anchor="end" class="v-evbasis">주봉 2025/04/07 14,784→2026/10/05 27,723 상승폭</text><line x1="314" y1="226.7" x2="327" y2="226.7" class="v-ev fib"/><path d="M 295 230.5 H 301 L 306 226.7 H 312" class="v-lead ev"/><text x="290" y="234.0" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">피보나치 38.2% 되돌림</tspan> <tspan class="v-evnum">24,503</tspan></text><text x="290" y="246.0" text-anchor="end" class="v-evbasis">일봉 10/06 27,723→11/20 22,513 하락폭</text><line x1="314" y1="272.9" x2="327" y2="272.9" class="v-ev calc"/><line x1="295" y1="272.9" x2="312" y2="272.9" class="v-lead ev"/><text x="290" y="276.4" text-anchor="end" class="v-evlab calc"><tspan class="v-evname">20일선</tspan> <tspan class="v-evnum">24,209</tspan></text><line x1="314" y1="346.9" x2="327" y2="346.9" class="v-ev real"/><line x1="295" y1="346.9" x2="312" y2="346.9" class="v-lead ev"/><text x="290" y="350.4" text-anchor="end" class="v-evlab real"><tspan class="v-evname">주요 지지 (8번 반응, 저항이던 가격이 지지로 바뀜)</tspan> <tspan class="v-evnum">23,739</tspan></text><line x1="330" y1="22.0" x2="350" y2="22.0" class="v-lead"/><circle cx="330" cy="22.0" r="5" fill="var(--v-up)" class="v-dot"/><text x="356" y="27.0" fill="var(--v-up)" class="v-tag">도착지</text><text x="478" y="27.0" text-anchor="end" class="v-price">25,803</text><text x="544" y="27.0" text-anchor="end" class="v-dist">+786</text><text x="598" y="27.0" text-anchor="end" class="v-dist">1.35배</text><path d="M 330 40.6 H 336 L 346 52.0 H 350" class="v-lead"/><circle cx="330" cy="40.6" r="5" fill="var(--v-trigger)" class="v-dot"/><text x="356" y="57.0" fill="var(--v-trigger)" class="v-tag">기준선</text><text x="478" y="57.0" text-anchor="end" class="v-price">25,685</text><text x="544" y="57.0" text-anchor="end" class="v-dist">+668</text><text x="598" y="57.0" text-anchor="end" class="v-dist">1.15배</text><line x1="330" y1="145.7" x2="350" y2="145.7" class="v-lead"/><circle cx="330" cy="145.7" r="7" fill="var(--v-now)" class="v-dot now"/><text x="356" y="150.7" fill="var(--v-now)" class="v-tag now halo">현재</text><text x="478" y="150.7" text-anchor="end" class="v-price now halo">25,017</text><line x1="330" y1="233.6" x2="350" y2="233.6" class="v-lead"/><circle cx="330" cy="233.6" r="5" fill="var(--v-down)" class="v-dot"/><text x="356" y="238.6" fill="var(--v-down)" class="v-tag">다음 지지</text><text x="478" y="238.6" text-anchor="end" class="v-price">24,459</text><text x="544" y="238.6" text-anchor="end" class="v-dist">−558</text><text x="598" y="238.6" text-anchor="end" class="v-dist">0.96배</text><line x1="330" y1="471.5" x2="350" y2="471.5" class="v-lead"/><circle cx="330" cy="471.5" r="5" fill="var(--v-buy)" class="v-dot"/><text x="356" y="476.5" fill="var(--v-buy)" class="v-tag">분할 매수 1차 (11/25 체결)</text><text x="478" y="476.5" text-anchor="end" class="v-price">22,948</text><text x="544" y="476.5" text-anchor="end" class="v-dist">−2,069</text><text x="598" y="476.5" text-anchor="end" class="v-dist">3.55배</text><path d="M 330 485.0 H 336 L 346 501.5 H 350" class="v-lead"/><circle cx="330" cy="485.0" r="5" fill="var(--v-buy)" class="v-dot"/><text x="356" y="506.5" fill="var(--v-buy)" class="v-tag">분할 매수 2차 (11/25 체결)</text><text x="478" y="506.5" text-anchor="end" class="v-price">22,862</text><text x="544" y="506.5" text-anchor="end" class="v-dist">−2,155</text><text x="598" y="506.5" text-anchor="end" class="v-dist">3.70배</text><line x1="330" y1="542.0" x2="350" y2="542.0" class="v-lead"/><circle cx="330" cy="542.0" r="5" fill="var(--v-cancel)" class="v-dot"/><text x="356" y="547.0" fill="var(--v-cancel)" class="v-tag">분할 매수 취소선</text><text x="478" y="547.0" text-anchor="end" class="v-price">22,500</text><text x="544" y="547.0" text-anchor="end" class="v-dist">−2,517</text><text x="598" y="547.0" text-anchor="end" class="v-dist">4.32배</text></svg></div><div class="v-leg"><span class="v-key real"><i></i>실제로 반응한 자리</span><span class="v-key calc"><i></i>이동평균</span><span class="v-key fib"><i></i>피보나치 계산선</span><span class="v-keytxt">오른쪽 숫자: 현재가와의 거리 · 하루 평균 변동폭의 몇 배인지</span></div><ul class="v-why"><li><i style="background:var(--v-up)"></i><b>도착지 25,803</b> 장중 고가 도달 시 체결분의 절반 매도</li><li><i style="background:var(--v-trigger)"></i><b>기준선 25,685</b> <strong>일봉 종가</strong> 상회로 판정</li><li><i style="background:var(--v-now)"></i><b>현재 25,017</b> 12/21 종가(현물) · 20일선·50일선 위 · 상대강도지수 56.7</li><li><i style="background:var(--v-down)"></i><b>다음 지지 24,459</b> <strong>일봉 종가</strong> 하회 시 23,739로</li><li><i style="background:var(--v-buy)"></i><b>분할 매수 1차 (11/25 체결) 22,948</b> 계좌의 2%</li><li><i style="background:var(--v-buy)"></i><b>분할 매수 2차 (11/25 체결) 22,862</b> 계좌의 2%</li><li><i style="background:var(--v-cancel)"></i><b>분할 매수 취소선 22,500</b> 일봉 종가 하회 시 체결된 두 회차 전량 매도</li></ul></div>
+<ul><li>상방: 일봉 종가 25,685 상회(1.14 ATR) → 도착지 25,803(1.35 ATR) → 추가 매수 없음. 25,803 장중 도달 시 체결분의 절반 매도 (도착지 도달).</li><li>머묾: 종가 24,459~25,685 사이 → 위쪽 첫 저항 25,109~25,286까지 0.16~0.46 ATR → 관망, 체결분은 그대로.</li><li>하방: 일봉 종가 24,459 하회(0.96 ATR) → 23,739(2.19 ATR)는 오늘 세션에는 닿기 어려운 거리 → 추가 매수 없음, 체결분은 그대로.</li></ul>
+<div class="viz rail"><div class="v-h">S&amp;P 500 (^GSPC) · 12/21 종가 7,349 · 하루 변동폭 130</div><div class="v-scroll"><svg viewBox="0 8 620 529" role="img" aria-label="S&amp;P 500 (^GSPC) · 12/21 종가 7,349 · 하루 변동폭 130 가격 레일"><rect x="0" y="10" width="620" rx="6" height="48.0" class="v-band up"/><rect x="0" y="280.0" width="620" rx="6" height="255.0" class="v-band dn"/><line x1="0" y1="130.6" x2="330" y2="130.6" class="v-nowline"/><line x1="498" y1="130.6" x2="620" y2="130.6" class="v-nowline"/><line x1="330" y1="10" x2="330" y2="535.0" class="v-rail"/><line x1="314" y1="53.8" x2="327" y2="53.8" class="v-ev fib"/><line x1="295" y1="53.8" x2="312" y2="53.8" class="v-lead ev"/><text x="290" y="57.3" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">피보나치 61.8% 되돌림</tspan> <tspan class="v-evnum">7,477</tspan></text><text x="290" y="69.3" text-anchor="end" class="v-evbasis">일봉 10/06 7,845→11/20 6,883 하락폭</text><line x1="314" y1="110.8" x2="327" y2="110.8" class="v-ev calc"/><line x1="295" y1="110.8" x2="312" y2="110.8" class="v-lead ev"/><text x="290" y="114.3" text-anchor="end" class="v-evlab calc"><tspan class="v-evname">200일선</tspan> <tspan class="v-evnum">7,382</tspan></text><line x1="314" y1="121.0" x2="327" y2="121.0" class="v-ev calc"/><path d="M 295 127.8 H 301 L 306 121.0 H 312" class="v-lead ev"/><text x="290" y="131.3" text-anchor="end" class="v-evlab calc halo"><tspan class="v-evname">50일선</tspan> <tspan class="v-evnum">7,365</tspan></text><line x1="314" y1="126.4" x2="327" y2="126.4" class="v-ev fib"/><path d="M 295 144.8 H 301 L 306 126.4 H 312" class="v-lead ev"/><text x="290" y="148.3" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">고점→저점 절반 되돌림</tspan> <tspan class="v-evnum">7,356</tspan></text><text x="290" y="160.3" text-anchor="end" class="v-evbasis">10/06 7,819→12/15 6,893 하락폭(종가)</text><line x1="314" y1="206.2" x2="327" y2="206.2" class="v-ev calc"/><line x1="295" y1="206.2" x2="312" y2="206.2" class="v-lead ev"/><text x="290" y="209.7" text-anchor="end" class="v-evlab calc"><tspan class="v-evname">20일선</tspan> <tspan class="v-evnum">7,223</tspan></text><line x1="314" y1="259.6" x2="327" y2="259.6" class="v-ev fib"/><line x1="295" y1="259.6" x2="312" y2="259.6" class="v-lead ev"/><text x="290" y="263.1" text-anchor="end" class="v-evlab fib"><tspan class="v-evname">피보나치 23.6% 되돌림</tspan> <tspan class="v-evnum">7,134</tspan></text><text x="290" y="275.1" text-anchor="end" class="v-evbasis">주봉 2025/04/07 4,835→2026/10/05 7,845 상승폭</text><line x1="314" y1="355.6" x2="327" y2="355.6" class="v-ev real"/><line x1="295" y1="355.6" x2="312" y2="355.6" class="v-lead ev"/><text x="290" y="359.1" text-anchor="end" class="v-evlab real"><tspan class="v-evname">주요 지지 (7번 반응, 저항이던 가격이 지지로 바뀜)</tspan> <tspan class="v-evnum">6,974</tspan></text><line x1="330" y1="22.0" x2="350" y2="22.0" class="v-lead"/><circle cx="330" cy="22.0" r="5" fill="var(--v-up)" class="v-dot"/><text x="356" y="27.0" fill="var(--v-up)" class="v-tag">도착지</text><text x="478" y="27.0" text-anchor="end" class="v-price">7,530</text><text x="544" y="27.0" text-anchor="end" class="v-dist">+181</text><text x="598" y="27.0" text-anchor="end" class="v-dist">1.39배</text><line x1="330" y1="58.0" x2="350" y2="58.0" class="v-lead"/><circle cx="330" cy="58.0" r="5" fill="var(--v-trigger)" class="v-dot"/><text x="356" y="63.0" fill="var(--v-trigger)" class="v-tag">기준선</text><text x="478" y="63.0" text-anchor="end" class="v-price">7,470</text><text x="544" y="63.0" text-anchor="end" class="v-dist">+121</text><text x="598" y="63.0" text-anchor="end" class="v-dist">0.93배</text><line x1="330" y1="130.6" x2="350" y2="130.6" class="v-lead"/><circle cx="330" cy="130.6" r="7" fill="var(--v-now)" class="v-dot now"/><text x="356" y="135.6" fill="var(--v-now)" class="v-tag now halo">현재</text><text x="478" y="135.6" text-anchor="end" class="v-price now halo">7,349</text><line x1="330" y1="280.0" x2="350" y2="280.0" class="v-lead"/><circle cx="330" cy="280.0" r="5" fill="var(--v-down)" class="v-dot"/><text x="356" y="285.0" fill="var(--v-down)" class="v-tag">다음 지지</text><text x="478" y="285.0" text-anchor="end" class="v-price">7,100</text><text x="544" y="285.0" text-anchor="end" class="v-dist">−249</text><text x="598" y="285.0" text-anchor="end" class="v-dist">1.92배</text><line x1="330" y1="395.2" x2="350" y2="395.2" class="v-lead"/><circle cx="330" cy="395.2" r="5" fill="var(--v-buy)" class="v-dot"/><text x="356" y="400.2" fill="var(--v-buy)" class="v-tag">분할 매수 1차 (12/15 체결)</text><text x="478" y="400.2" text-anchor="end" class="v-price">6,908</text><text x="544" y="400.2" text-anchor="end" class="v-dist">−441</text><text x="598" y="400.2" text-anchor="end" class="v-dist">3.39배</text><line x1="330" y1="493.0" x2="350" y2="493.0" class="v-lead"/><circle cx="330" cy="493.0" r="5" fill="var(--v-buy)" class="v-dot"/><text x="356" y="498.0" fill="var(--v-buy)" class="v-tag">분할 매수 2차</text><text x="478" y="498.0" text-anchor="end" class="v-price">6,745</text><text x="544" y="498.0" text-anchor="end" class="v-dist">−604</text><text x="598" y="498.0" text-anchor="end" class="v-dist">4.65배</text><line x1="330" y1="523.0" x2="350" y2="523.0" class="v-lead"/><circle cx="330" cy="523.0" r="5" fill="var(--v-cancel)" class="v-dot"/><text x="356" y="528.0" fill="var(--v-cancel)" class="v-tag">분할 매수 취소선</text><text x="478" y="528.0" text-anchor="end" class="v-price">6,695</text><text x="544" y="528.0" text-anchor="end" class="v-dist">−654</text><text x="598" y="528.0" text-anchor="end" class="v-dist">5.03배</text></svg></div><div class="v-leg"><span class="v-key real"><i></i>실제로 반응한 자리</span><span class="v-key calc"><i></i>이동평균</span><span class="v-key fib"><i></i>피보나치 계산선</span><span class="v-keytxt">오른쪽 숫자: 현재가와의 거리 · 하루 평균 변동폭의 몇 배인지</span></div><ul class="v-why"><li><i style="background:var(--v-up)"></i><b>도착지 7,530</b> 장중 고가 도달 시 체결분의 절반 매도</li><li><i style="background:var(--v-trigger)"></i><b>기준선 7,470</b> <strong>일봉 종가</strong> 상회로 판정</li><li><i style="background:var(--v-now)"></i><b>현재 7,349</b> 12/21 종가(현물) · 20일선 위, 50일선 아래 · 상대강도지수 53.8</li><li><i style="background:var(--v-down)"></i><b>다음 지지 7,100</b> <strong>일봉 종가</strong> 하회 시 6,974로</li><li><i style="background:var(--v-buy)"></i><b>분할 매수 1차 (12/15 체결) 6,908</b> 계좌의 2%</li><li><i style="background:var(--v-buy)"></i><b>분할 매수 2차 6,745</b> 계좌의 2% · 장중 저가 도달 시</li><li><i style="background:var(--v-cancel)"></i><b>분할 매수 취소선 6,695</b> 일봉 종가 하회 시 매수 계획 종료</li></ul></div>
+<ul><li>상방: 일봉 종가 7,470 상회(0.93 ATR) → 도착지 7,530(1.39 ATR) → 추가 매수 없음. 7,530 장중 도달 시 체결분의 절반 매도 (도착지 도달).</li><li>머묾: 종가 7,100~7,470 사이 → 첫 저항 7,356~7,382(절반 되돌림 · 50일선 · 200일선)까지 0.05~0.25 ATR → 관망, 체결분은 그대로.</li><li>하방: 일봉 종가 7,100 하회(1.91 ATR) → 6,974 → 추가 매수 없음. 2차 분할 매수(계좌 2%) 6,745는 4.63 ATR 아래라 오늘 세션에는 닿기 어려운 거리.</li></ul>
+</section>
+<section class="sec">
+<h3>밤사이 변화</h3>
+<ul><li>코스피 5,173(<span class="neg">-2.21%</span>), 닛케이 61,014(<span class="neg">-0.69%</span>) 마감. 코스피200 야간선물 776.00(정규장 종가 대비 <span class="neg">-1.20%</span>).</li><li>3월물 기준 나스닥100 선물 27,767(<span class="neg">-1.46%</span>), S&amp;P 500 선물 7,374(<span class="neg">-0.55%</span>). VIX 17.74(<span class="pos">+4.35%</span>).</li><li>WTI 선물 84.91달러(<span class="pos">+3.62%</span>) · 원/달러 1,339원(<span class="neg">-0.27%</span>) · 100엔당 826원(<span class="neg">-0.57%</span>).</li><li>미 하원의 AI 반도체 수출 통제 강화 법안 통과 → 엔비디아·ASML 장전 약세, 미국 증시 하락 출발 예상(CNBC·Reuters). 미 10년물 금리 5% 위 유지(CNBC).</li></ul>
+</section>
+<section class="sec">
+<h3>오늘 장 전망</h3>
+<ul><li>선물 등락률을 전일 종가에 대면 나스닥 24,653 · S&amp;P 500 7,308 부근 → 하락 출발로 봄. 나스닥 선물 낙폭이 S&amp;P 500 선물의 2.6배. 아시아 현물도 하락 마감이라 방향이 같음.</li><li>나스닥은 시가부터 50일선 24,792 아래, 다음 지지 24,459까지 194포인트(0.33 ATR) → 오늘 세션 안에서 24,459 종가 판정이 걸릴 것으로 봄.</li><li>S&amp;P 500은 7,308 출발이어도 7,100까지 208포인트(1.6 ATR) → 하루 변동폭 밖이라 기준선 사이에서 머물 것으로 봄.</li></ul>
+</section>
+<section class="sec">
+<h3>투자심리</h3>
+<div class="viz gauge"><div class="v-h">공포·탐욕 지수 (0~100)</div><div class="v-grow"><div class="v-glab">S&amp;P 500 (CNN)</div><div class="v-gtrack"><span class="v-gmove" style="left:40.10%;width:2.30%"></span><span class="v-gprev" style="left:40.10%"></span><span class="v-gcur" style="left:42.40%"></span></div><div class="v-gval"><b>42.4</b> 공포 <span class="pos">+2.3</span></div></div><div class="v-gnote">CNN 2026-12-22 개장 전 갱신값 · 미국 정규장은 12/21(월) 세션이 마지막</div><div class="v-grow"><div class="v-glab">코스피 (CNN 방식)</div><div class="v-gtrack"><span class="v-gmove" style="left:61.90%;width:3.40%"></span><span class="v-gprev" style="left:65.30%"></span><span class="v-gcur" style="left:61.90%"></span></div><div class="v-gval"><b>61.9</b> 탐욕 <span class="neg">−3.4</span></div></div><div class="v-gnote">2026-12-22(화) 한국 세션 데이터 기준</div><div class="v-gleg"><span>공포</span><span>중립</span><span>탐욕</span></div></div>
+<figure><a href="feargreed_20261222.png" target="_blank" rel="noopener"><img src="feargreed_20261222.png" alt="공포·탐욕 게이지 (2026-12-22)" loading="lazy"></a><figcaption>공포·탐욕 게이지 (2026-12-22)</figcaption></figure>
+<ul><li>S&amp;P 500: 안전자산 수요 82.8이 끌어올리고 정크본드 수요 1.0 · 모멘텀 15.6이 끌어내림. 1주 전 24.0, 1개월 전 18.6.</li><li>코스피: CNN 방식을 한국 데이터로 재구성한 값이며 공식 지수 아님, 일곱 항목 모두 사용. 변동성 98.6이 가장 높고 모멘텀 13.6이 가장 낮음.</li></ul>
+</section>
+<section class="sec">
+<h3>ETF 스윙 계획</h3>
+<div class="table-wrap"><table><thead><tr><th>ETF</th><th>등록일</th><th>현재</th><th>진입</th><th>손절</th><th>목표</th><th>상태</th></tr></thead><tbody><tr><td>Invesco QQQ (QQQ)</td><td>2026-11-06</td><td>678</td><td>663</td><td>640</td><td>702</td><td>손절 (진입 2026-11-09, 종료 2026-11-20)</td></tr><tr><td>SPDR S&amp;P 500 (SPY)</td><td>2026-11-11</td><td>731</td><td>759</td><td>746</td><td>777</td><td>손절 (진입 2026-11-11, 종료 2026-11-16)</td></tr><tr><td>에너지 (XLE)</td><td>2026-10-20</td><td>60.55</td><td>70.80</td><td>68.87</td><td>74.54</td><td>진입 대기</td></tr><tr><td>필수소비재 (XLP)</td><td>2026-10-23</td><td>87.26</td><td>94.21</td><td>92.40</td><td>99.40</td><td>진입 대기</td></tr><tr><td>헬스케어 (XLV)</td><td>2026-11-13</td><td>178</td><td>—</td><td>—</td><td>—</td><td>패스(진입 계획 없음)</td></tr><tr><td>임의소비재 (XLY)</td><td>2026-12-02</td><td>118</td><td>123</td><td>120</td><td>126</td><td>진입 대기</td></tr></tbody></table></div>
+<ul><li>오늘 진입선에 닿을 만한 계획 없음(가장 가까운 XLY도 현재 118달러, 진입 123달러). 종가로 넘어도 S&amp;P 500 200일선 7,382 회복 전에는 진입하지 않음.</li></ul>
+</section>
+<section class="sec">
+<h3>확인 캘린더</h3>
+<ul><li>오늘 세션에 예정된 경제지표는 일정 조회에서 없음.</li></ul>
+</section>
+<section class="sec">
+<h3>데이터 상태</h3>
+<ul><li>뉴스 원천 중 Yahoo Finance Top Stories가 비어 있음.</li></ul>
+</section>
+<div class="gloss"><p class="note">ATR(하루 평균 변동폭): 최근 14일 동안 하루에 오르내린 폭의 평균.</p><p class="note">상대강도지수(RSI): 최근 14일 오른 폭과 내린 폭의 비율을 0~100으로 나타낸 값.</p><p class="note">20일선·50일선: 최근 가격에 무게를 더 둔 지수이동평균.</p><p class="note">200일선: 최근 200거래일 종가의 단순 평균.</p><p class="note">피보나치 되돌림: 직전 상승폭(또는 하락폭)의 일정 비율로 계산한 가격선.</p><p class="note">VIX(변동성지수): S&amp;P 500 옵션 가격에서 뽑은 향후 30일 예상 변동성.</p></div>
+<p><a class="dl" href="report.md">Markdown 원문</a></p></div></body></html>

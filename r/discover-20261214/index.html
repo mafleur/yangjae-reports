@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>종목 발굴 리포트 · 2026-12-14</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#fff;--fg:#1c1c1a;--muted:#6b6b66;--line:#e3e3df;
+--accent:#2f6f4f;--accent-soft:#e8f1ec;--code:#f3f3f0;
+--pos:#1a7d4f;--neg:#c2402c;--hl:#fff3b8;--hl-fg:#3d3200;
+--danger:#c2402c;--danger-bg:#fdf1ee;--key:#2f6f4f;--key-bg:#eef5f1;
+--info:#5a6b86;--info-bg:#f0f3f8;--sec:#f5f5f3}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--panel:#1c1c1b;--fg:#e8e8e4;
+--muted:#9a9a93;--line:#2e2e2b;--accent:#7dc4a0;--accent-soft:#1e2a24;--code:#232322;
+--pos:#5fcf98;--neg:#f08b76;--hl:#4a3f10;--hl-fg:#ffe8a3;
+--danger:#f08b76;--danger-bg:#2b1c18;--key:#7dc4a0;--key-bg:#18241e;
+--info:#9db1d0;--info-bg:#1a1e26;--sec:#1a1a19}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;
+-webkit-text-size-adjust:100%}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 80px}
+a{color:var(--accent)}
+header.site{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
+header.site h1{font-size:19px;margin:0;letter-spacing:-.01em}
+header.site .sub{color:var(--muted);font-size:13px}
+.back{font-size:13px;text-decoration:none}
+.meta{color:var(--muted);font-size:13px;margin:0 0 18px}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);
+border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;margin-right:8px}
+h1.title{font-size:22px;line-height:1.3;margin:0 0 6px;letter-spacing:-.02em}
+.lede{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+border-radius:6px;padding:14px 16px;margin:0 0 22px;font-size:15px;font-weight:500}
+.lede .lbl{display:block;color:var(--muted);font-size:11px;font-weight:700;
+letter-spacing:.09em;text-transform:uppercase;margin-bottom:5px}
+h2{font-size:20px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:20px 0 8px}
+h4{font-size:15px;margin:20px 0 6px;color:var(--muted)}
+p{margin:0 0 12px}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin-bottom:5px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+figure{margin:20px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{color:var(--muted);font-size:13px;margin-top:7px;text-align:center}
+.table-wrap{overflow-x:auto;margin:0 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600}
+.missing{color:#b4553c;font-size:14px}
+.note{color:var(--muted);font-size:12px;line-height:1.55;margin:-2px 0 14px;opacity:.78}
+.sec{background:var(--sec);border-radius:6px;padding:2px 14px 6px;margin:0 0 12px}
+.sec>h2:first-child,.sec>h3:first-child{margin-top:12px}
+.gloss{background:var(--sec);border-radius:6px;padding:10px 14px;margin:0 0 12px}
+.gloss .note{margin:0 0 4px}
+.gloss .note:last-child{margin-bottom:0}
+.rr{font-size:1.06em;font-weight:800;font-variant-numeric:tabular-nums;
+white-space:nowrap;padding:1px 6px;border-radius:5px;
+color:var(--pos);background:var(--key-bg);box-shadow:inset 0 0 0 1px var(--pos)}
+.rr.low{color:var(--neg);background:var(--danger-bg);box-shadow:inset 0 0 0 1px var(--neg)}
+.pos{color:var(--pos);font-weight:600;font-variant-numeric:tabular-nums}
+.neg{color:var(--neg);font-weight:600;font-variant-numeric:tabular-nums}
+mark{background:var(--hl);color:var(--hl-fg);padding:0 3px;border-radius:3px}
+td strong,th strong{font-weight:700}
+.callout{border:1px solid var(--line);border-left:4px solid var(--info);
+background:var(--info-bg);border-radius:6px;padding:12px 15px;margin:0 0 18px}
+.callout .ct{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;
+text-transform:uppercase;color:var(--info);margin-bottom:6px}
+.callout p{margin:0 0 7px;font-size:14px}
+.callout p:last-child{margin-bottom:0}
+.callout.danger{border-left-color:var(--danger);background:var(--danger-bg)}
+.callout.danger .ct{color:var(--danger)}
+.callout.key{border-left-color:var(--key);background:var(--key-bg)}
+.callout.key .ct{color:var(--key)}
+.dl{display:inline-block;font-size:13px;text-decoration:none;border:1px solid var(--line);
+border-radius:6px;padding:6px 12px;margin-top:8px}
+.warn{background:var(--accent-soft);border:1px solid var(--line);border-radius:6px;
+padding:10px 14px;font-size:13px;color:var(--muted);margin:0 0 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters input{flex:1;min-width:160px;padding:8px 12px;border:1px solid var(--line);
+border-radius:6px;background:var(--panel);color:var(--fg);font-size:14px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);
+border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);
+border-color:var(--accent);font-weight:600}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:15px 17px;margin-bottom:11px;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--accent)}
+.card h2{font-size:17px;margin:0 0 5px;border:0;padding:0}
+.card .sum{color:var(--muted);font-size:14px;margin:0}
+.card .row{display:flex;align-items:center;gap:8px;margin-bottom:7px;flex-wrap:wrap}
+.card time{color:var(--muted);font-size:12px}
+.empty{color:var(--muted);text-align:center;padding:40px 0;font-size:14px}
+footer{color:var(--muted);font-size:12px;margin-top:44px;padding-top:14px;
+border-top:1px solid var(--line)}
+
+:root{--v-up:#1a7d4f;--v-trigger:#2f6f4f;--v-now:#1c1c1a;--v-down:#c98a2e;
+--v-buy:#3b74c4;--v-cancel:#c2402c;--v-bandup:rgba(26,125,79,.07);
+--v-banddn:rgba(194,64,44,.07);--v-fib:#7b55b8}
+@media (prefers-color-scheme:dark){:root{--v-up:#5fcf98;--v-trigger:#7dc4a0;
+--v-now:#e8e8e4;--v-down:#e0ac57;--v-buy:#6f9fe0;--v-cancel:#f08b76;
+--v-bandup:rgba(95,207,152,.09);--v-banddn:rgba(240,139,118,.09);--v-fib:#b79ae6}}
+.viz{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:14px 16px 12px;margin:0 0 16px}
+.viz .v-h{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.viz svg{width:100%;height:auto;display:block;overflow:visible}
+.viz.rail svg{max-width:700px}
+.v-scroll{overflow-x:auto}
+.v-rail{stroke:var(--line);stroke-width:2}
+.v-lead{fill:none;stroke:var(--line);stroke-width:1.1}
+.v-lead.ev{opacity:.7}
+.v-band.up{fill:var(--v-bandup)}
+.v-band.dn{fill:var(--v-banddn)}
+.v-nowline{stroke:var(--v-now);stroke-width:1;stroke-dasharray:2 4;opacity:.4}
+.v-dot{stroke:var(--panel);stroke-width:2}
+.v-dot.now{stroke-width:3}
+.v-ev{stroke:var(--muted);stroke-width:2;opacity:.75}
+.v-ev.calc{stroke-dasharray:3 2.5;opacity:.6}
+.v-ev.fib{stroke:var(--v-fib);stroke-dasharray:3 2.5;opacity:1}
+.v-evlab{font-size:11px;fill:var(--muted)}
+.v-evlab.fib .v-evname{fill:var(--v-fib);font-weight:600}
+.v-evnum{font-variant-numeric:tabular-nums;font-weight:700;fill:var(--fg);opacity:.75}
+.v-evbasis{font-size:9.5px;fill:var(--muted);opacity:.85}
+.halo{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.v-tag{font-size:12.5px;font-weight:700}
+.v-tag.now{fill:var(--fg)}
+.v-price{font-size:15px;font-weight:700;fill:var(--fg);font-variant-numeric:tabular-nums}
+.v-price.now{font-weight:800}
+.v-dist{font-size:11.5px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.v-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11px;color:var(--muted);
+margin:8px 0 0;line-height:1.5}
+.v-key{display:inline-flex;align-items:center;gap:5px}
+.v-key i{display:inline-block;width:16px;border-top:2px solid var(--muted);opacity:.75}
+.v-key.calc i{border-top-style:dashed}
+.v-key.fib i{border-top:2px dashed var(--v-fib);opacity:1}
+.v-key.fib{color:var(--v-fib)}
+.v-why{list-style:none;margin:9px 0 0;padding:9px 0 0;border-top:1px solid var(--line)}
+.v-why li{position:relative;padding-left:15px;margin-bottom:4px;font-size:12.5px;
+line-height:1.5;color:var(--muted)}
+.v-why li i{position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%}
+.v-why li b{color:var(--fg);font-weight:700;font-variant-numeric:tabular-nums}
+.v-brow{display:grid;grid-template-columns:150px 1fr 88px;gap:8px;align-items:center;
+margin-bottom:5px}
+.v-blab{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v-btrack{position:relative;height:17px;background:var(--code);border-radius:3px}
+.v-bzero{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--line)}
+.v-bar{position:absolute;top:3px;bottom:3px;border-radius:2px}
+.v-bar.pos{background:var(--pos)}
+.v-bar.neg{background:var(--neg)}
+.v-bval{font-size:13px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.v-bval.pos{color:var(--pos)}
+.v-bval.neg{color:var(--neg)}
+.v-bnote{grid-column:2/4;font-size:11px;color:var(--muted);margin:-3px 0 5px}
+.v-grow{display:grid;grid-template-columns:96px 1fr 152px;gap:10px;align-items:center;
+margin-bottom:9px}
+.v-glab{font-size:13px}
+.v-gtrack{position:relative;height:9px;border-radius:5px;
+background:linear-gradient(90deg,var(--neg) 0%,#c98a2e 34%,var(--muted) 50%,
+#6f9f5a 66%,var(--pos) 100%);opacity:.9}
+.v-gmove{position:absolute;top:-3px;height:15px;background:var(--fg);opacity:.16;
+border-radius:3px}
+.v-gprev{position:absolute;top:-1px;width:11px;height:11px;margin-left:-5px;
+border-radius:50%;border:2px solid var(--muted);background:var(--panel);opacity:.85}
+.v-gcur{position:absolute;top:-5px;width:19px;height:19px;margin-left:-9px;
+border-radius:50%;border:3px solid var(--fg);background:var(--panel)}
+.v-gnote{font-size:11px;color:var(--muted);margin:-4px 0 6px 106px}
+.v-gval{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-gval b{color:var(--fg);font-size:15px;margin-right:3px}
+.v-chead{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.v-cscore{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-cscore b{font-size:20px;color:var(--fg);font-weight:800}
+.v-cbar{height:5px;border-radius:3px;background:var(--code);overflow:hidden;margin:2px 0 10px}
+.v-cbar span{display:block;height:100%;background:var(--pos);border-radius:3px}
+.v-clist{list-style:none;margin:0;padding:0;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:2px 16px}
+.v-clist li{display:grid;grid-template-columns:13px 1fr auto;gap:7px;align-items:baseline;
+padding:3px 0;font-size:13px}
+.v-cmark{width:9px;height:9px;border-radius:50%;align-self:center}
+.v-clist li.ok .v-cmark{background:var(--pos)}
+.v-clist li.no .v-cmark{background:var(--neg)}
+.v-clist li.na .v-cmark{background:var(--line);box-shadow:inset 0 0 0 1px var(--muted)}
+.v-clist li.na{opacity:.6}
+.v-cname{color:var(--fg)}
+.v-clist li.no .v-cname{font-weight:700;color:var(--neg)}
+.v-cval{color:var(--muted);font-variant-numeric:tabular-nums;font-size:12px}
+.v-cwant{grid-column:2/4;color:var(--muted);font-size:11px;margin:-2px 0 2px}
+.v-cfail{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);
+font-size:12.5px;color:var(--neg);font-weight:600}
+.v-gleg{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);
+margin:2px 0 0 106px;max-width:calc(100% - 258px)}
+@media (max-width:620px){
+.viz.rail svg{min-width:540px;direction:ltr}
+.v-scroll{direction:rtl}
+.v-brow{grid-template-columns:104px 1fr 72px}
+.v-grow{grid-template-columns:78px 1fr 118px}
+.v-gleg{margin-left:88px;max-width:calc(100% - 196px)}
+.v-gnote{margin-left:88px}}
+</style>
+</head><body><div class="wrap"><header class="site"><a class="back" href="../../index.html">← 전체 리포트</a></header>
+<p class="meta"><span class="badge">종목 발굴</span>2026-12-14 12:06</p>
+<h1 class="title">종목 발굴 리포트 · 2026-12-14</h1>
+<div class="lede"><span class="lbl">한 줄 결론</span>삼현 (437730.KQ): 대기. 95,305원 일봉 종가 돌파 시 매수, 손익비 <b class="rr">1:2.02</b> (손절 1.85 ATR). 83,388원에서 전량 매도 (손절), 74,800원 종가 이탈 시 매수 계획 종료; 킴코 리얼티 (KIM): 대기. 24.75달러 눌림 매수, 손익비 <b class="rr">1:4.87</b> (손절 0.86 ATR). 24.40달러에서 전량 매도 (손절), 24.50달러 종가 이탈 시 매수 계획 종료</div>
+<p class="note">삼현(437730.KQ)은 자동차·방산·로봇용 모터와 제어기 등 전동 구동 부품을 만드는 코스닥 상장사.</p>
+<p class="note">킴코 리얼티(KIM)는 식료품점 중심의 근린형 쇼핑센터를 보유·임대하는 미국 리츠(부동산투자회사).</p>
+<section class="sec">
+<h3>시장 국면</h3>
+<ul><li>코스피 5,064이 200일 이동평균 6,513 아래 (<span class="neg">-22.25%</span>), 2026-10-13부터. 12/11 종가 기준(오늘 장 미종료)</li><li>S&amp;P 500 7,066이 200일 이동평균 7,374 아래 (<span class="neg">-4.18%</span>), 2026-12-04부터</li><li>두 시장 모두 200일선 아래. 이 저장소의 검증에서 200일선 아래 신규 진입은 낙폭을 키웠음(CLAUDE.md §6-6). 발굴 리포트는 규칙상 계획을 그대로 냄</li><li>주도섹터(지수 대비 20일 초과수익): 한국 AI전력기기 <span class="pos">+15.62%</span> · 증권 <span class="pos">+11.59%</span> / 미국 커뮤니케이션 <span class="pos">+10.11%</span> · 부동산 <span class="pos">+5.15%</span></li><li>훑은 종목: 한국 109개 → 후보 1개, 미국 200개 → 후보 3개(나머지 2개는 DOC·FWONK)</li></ul>
+</section>
+<section class="sec">
+<h3>삼현 (437730.KQ)</h3>
+<ul><li>오늘 봉은 12:00 장중 값(81,500원)이며 종가가 아님. 종가로 판정하는 선은 오늘 15:30 종가로 판정</li></ul>
+<aside class="callout danger"><span class="ct">손절·무효화 기준</span><p>83,388원에서 전량 매도 (손절). 장중 저가 기준, 진입 후에만 유효. 아래 3단계와 별개로 작동</p><p>진입 후 95,305원 종가 이탈 → 3거래일 내 회복 실패(또는 88,857원 아래 종가) → 반등이 95,305원에서 막히면 전량 매도 (시나리오 폐기). 장중 일시 이탈은 해당 없음</p><p>미진입 상태에서 74,800원 종가 이탈 시 매수 계획 종료</p></aside>
+<h4>핵심 가격</h4>
+<div class="table-wrap"><table><thead><tr><th>기준선</th><th>가격</th><th>판정</th><th>지금</th></tr></thead><tbody><tr><td>회복선(진입)</td><td>95,305원</td><td>일봉 종가 돌파</td><td><span class="pos">+16.94%</span> 위 (2.14 ATR)</td></tr><tr><td>집행 손절</td><td>83,388원</td><td>장중 저가 터치</td><td>미진입. 진입 후에만 유효</td></tr><tr><td>관망 종료 기준</td><td>74,800원</td><td>일봉 종가 이탈</td><td><span class="neg">-8.22%</span> 아래 (1.04 ATR) · 11/30 고점이자 74,800~75,000원 겹침 구간 하단</td></tr><tr><td>확인선</td><td>65,701원</td><td>종가 돌파 후 되돌림 지지</td><td>돌파 완료. 단기 회복선 60,945원도 회복 완료 · 박스 상단 67,267원은 맥락</td></tr><tr><td>폐기선</td><td>28,217원 (180봉 박스 하단)</td><td>이탈 후 3거래일 회복 실패(또는 21,768원 아래 종가) + 반등에서 저항 확인</td><td><span class="neg">-65.38%</span> 아래 (8.26 ATR) · 실무상 작동하지 않음</td></tr></tbody></table></div>
+<div class="viz checks"><div class="v-chead"><span class="v-h">조건 점검</span><span class="v-cscore"><b>8</b>/9</span></div><div class="v-cbar"><span style="width:88.9%"></span></div><ul class="v-clist"><li class="ok"><span class="v-cmark"></span><span class="v-cname">20일선 위</span><span class="v-cval">81,500원</span><span class="v-cwant">현재가 &gt; 20일선(64,835원)</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">이동평균 정배열</span><span class="v-cval">20일선 64,835 &gt; 50일선 55,258원</span><span class="v-cwant">20일선 &gt; 50일선</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">200일선 위</span><span class="v-cval">200일선 46,691원</span><span class="v-cwant">현재가 &gt; 200일선</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">52주 고점 대비</span><span class="v-cval"><span class="neg">-3.89%</span></span><span class="v-cwant"><span class="neg">-25%</span> 이내</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">지수 대비 20일 초과수익</span><span class="v-cval"><span class="pos">+66.78%</span></span><span class="v-cwant">0%보다 큼</span></li><li class="no"><span class="v-cmark"></span><span class="v-cname">상대강도선 신고가</span><span class="v-cval">60일 신고가 아님</span><span class="v-cwant">60일 신고가</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">거래량 강도</span><span class="v-cval">최근 5일 최대 3.99배</span><span class="v-cwant">20일 평균의 1.3배 이상(돌파형)</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">박스 안쪽</span><span class="v-cval">매집 우위</span><span class="v-cwant">분산 우위가 아님</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">손익비</span><span class="v-cval">2.02</span><span class="v-cwant">1 이상</span></li></ul><div class="v-cfail">미달 — 상대강도선 신고가</div></div>
+<h4>대표 셋업</h4>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>셋업</td><td>돌파 매수 · 돌파 확인형 · 모멘텀 (&quot;저항을 돌파하면 그 방향이 이어진다&quot;). 자주 틀리고 소수가 크게 맞는 유형(일반적 성격이며 이 엔진에서 잰 값 아님)</td></tr><tr><td>진입</td><td>95,305원 종가 돌파. 95,000~95,611원에 근거 2개 겹침: 라운드피겨 95,000 + 피보나치 127.2% 확장(주봉)</td></tr><tr><td>손절</td><td>83,388원 (진입 대비 <span class="neg">-12.5%</span>). 85,000~88,101원(라운드피겨 + 피보나치 127.2% 확장(일봉)) 구간 안에 두지 않고 그 아래로 내림</td></tr><tr><td>목표</td><td>119,412원 전량 매도, 단일 목표 (<span class="pos">+25.29%</span>). 피보나치 161.8% 확장(주봉)</td></tr><tr><td>손익비</td><td><b class="rr">1:2.02</b> (손절 1.85 ATR). 손절이 이미 구조 아래라 구조적 손절 기준 값도 같음</td></tr></tbody></table></div>
+<ul><li>대표 선정: 손익비 × 돌파 확인형 × 근거 겹침. 74,900원 눌림 후보(손익비 <b class="rr">1:1.75</b>)는 구조 미확인(선취형)이라 돌파 매수를 대표로 씀. 상대강도·거래량 배수 1.15배(20일 초과수익 <span class="pos">+66.78%</span>, 돌파 구간 거래량 최대 3.99배)는 순서를 바꾸지 않음</li><li>진입은 모멘텀, 집행은 구조 아래 손절 + 119,412원 전량 매도. 진입~목표 3.74 ATR이지만 집행 정책상 트레일링 없음. 분할하면 손익비 <b class="rr">1:2.02</b> → <b class="rr">1:1.42</b>라 단일 매도. 119,412원 종가 돌파 후는 새 셋업으로 다시 잡음</li></ul>
+<figure><a href="437730_KQ_20261214.png" target="_blank" rel="noopener"><img src="437730_KQ_20261214.png" alt="삼현 전략도" loading="lazy"></a><figcaption>삼현 전략도</figcaption></figure>
+<h4>무효화 3단계</h4>
+<ul><li>관찰: 진입 후 95,305원 아래 종가 → 신규 매수만 중단, 손절 유지. 되돌아오면 속임수 하락일 수 있음</li><li>경고: 이탈 후 3거래일 안에 95,305원 종가 회복 실패, 또는 그 전에 88,857원 아래 종가(ATR 1배 추가 하락) 중 먼저 오는 쪽 → 반등 시 95,305원 반응 확인</li><li>무효: 반등이 95,305원에서 막히고 되밀림(지지→저항) → 전량 매도 (시나리오 폐기)</li><li>집행 손절 83,388원은 단계와 무관하게 작동. 장중 일시 이탈은 어느 단계도 아님</li><li>논지 점검: 폐기선 28,217원이 8.26 ATR 아래라 가격 무효화로 쓸 수 없음. 다음 실적일·컨센서스 자료가 없어 실적 기준 논지 무효화도 걸 수 없음 → 미진입자는 74,800원 종가 이탈을 기준으로 봄</li></ul>
+<h4>세 시나리오</h4>
+<ul><li>상승 전환: 엔진 조건(60,945원 회복 → 65,701원 돌파)은 12/10까지 충족. 다음은 95,305원 종가 돌파 → 119,412원에서 전량 매도 (목표 도달)</li><li>횡보 지속: 74,800원 위, 95,305원 아래에서 머묾. 매물 소화 국면이며 부정 신호 아님. 추적: 지지 테스트 거래량(현재 감소), 저점 절상(현재 절상), 상승봉 대 하락봉 거래량비(현재 1.62)</li><li>시나리오 폐기: 28,217원 이탈 후 3거래일 회복 실패(또는 21,768원 아래 종가) + 반등에서 저항 확인 → 매집이 아닌 재분산. 실무적으로는 그 전에 74,800원 종가 이탈로 매수 계획 종료</li></ul>
+<h4>지지·저항과 구조</h4>
+<div class="table-wrap"><table><thead><tr><th>가격대</th><th>겹치는 근거</th></tr></thead><tbody><tr><td>74,800~75,000원</td><td>11/30 스윙고점 + 라운드피겨 75,000, 10봉 전 반응 (관망 종료 기준)</td></tr><tr><td>64,835~67,267원</td><td>20일선 + 라운드피겨 + 박스 상단 (확인선)</td></tr><tr><td>60,250~63,260원</td><td>9회 반응 가격대(지지→저항 전환) + 스윙고점 + 피보나치 23.6% 되돌림(일봉·주봉), 4봉 전 반응 — 가장 두꺼움 (단기 회복선)</td></tr></tbody></table></div>
+<p><strong>박스</strong></p>
+<ul><li>180봉(약 9개월) 창, 28,217~67,267원, 폭 6.06 ATR. 가격의 95%를 담아 성립(40·90봉 창은 불성립). 조회 일봉 664개</li><li>직전 구간(11,687~71,667원)과 겹쳐 같은 횡보의 연장. 현재가는 박스 상단 위</li><li>박스 안쪽: <mark>매집 우위</mark>. 저점 절상 · 상승봉 대 하락봉 거래량비 1.62</li><li>지지 테스트 거래량: 6/26 0.97배 → 7/21 1.08배 → 7/29 2.68배 → 9/3 0.4배 → 11/10 0.91배 (감소)</li></ul>
+<figure><a href="437730_KQ_20261214_structure.png" target="_blank" rel="noopener"><img src="437730_KQ_20261214_structure.png" alt="삼현 구조도" loading="lazy"></a><figcaption>삼현 구조도</figcaption></figure>
+<p><strong>되돌림·확장</strong></p>
+<ul><li>일봉: 7/21 25,900원 → 11/30 74,800원 상승. 현재가는 그 고점 위라 되돌림 구간 밖, 위로 127.2% 확장 88,101원 · 161.8% 확장 105,020원</li><li>주봉: 2025-04-07 8,110원 → 2026-01-12 76,900원. 127.2% 확장 95,611원(진입) · 161.8% 확장 119,412원(목표)</li></ul>
+<figure><a href="437730_KQ_20261214_fib.png" target="_blank" rel="noopener"><img src="437730_KQ_20261214_fib.png" alt="삼현 피보나치 집중도" loading="lazy"></a><figcaption>삼현 피보나치 집중도</figcaption></figure>
+<p><strong>신호일</strong></p>
+<ul><li>11/30 68,800원 강세 신호 → 12/4 69,000원·12/9 69,800원 속임수 상승 → 12/10 83,300원·12/11 81,400원 강세 신호</li><li>엔진의 국면 후보는 분산(박스 상단 부근 속임수 상승)인데 박스 안쪽은 매집 우위라 엇갈림. 12/10 이후 상단 위 종가가 이어지는 중</li></ul>
+<figure><a href="437730_KQ_20261214_wyckoff.png" target="_blank" rel="noopener"><img src="437730_KQ_20261214_wyckoff.png" alt="삼현 신호일 집중도" loading="lazy"></a><figcaption>삼현 신호일 집중도</figcaption></figure>
+<h4>와이코프 분석</h4>
+<p class="note">와이코프: 큰 손이 물량을 모으는 박스(매집)와 넘기는 박스(분산)를, 박스 안에서 일어난 사건의 순서로 읽는 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉·주봉 모두 분산(천장 만들기) 구도로 읽힘. 일봉은 A 단계(상승 멈춤), 주봉은 D 단계(박스 아래로 이동)</p><p>일봉은 84,473원 위 종가, 주봉은 93,495원 위 종가면 구도 무산. 돌파 매수 진입선 95,305원은 두 무산선보다 위</p></aside>
+<p>#### 차트와 선 긋는 방법</p>
+<figure><a href="437730.KQ_20261214_wyckoff_1d.png" target="_blank" rel="noopener"><img src="437730.KQ_20261214_wyckoff_1d.png" alt="삼현 와이코프 일봉" loading="lazy"></a><figcaption>삼현 와이코프 일봉</figcaption></figure>
+<figure><a href="437730.KQ_20261214_wyckoff_1wk.png" target="_blank" rel="noopener"><img src="437730.KQ_20261214_wyckoff_1wk.png" alt="삼현 와이코프 주봉" loading="lazy"></a><figcaption>삼현 와이코프 주봉</figcaption></figure>
+<ul><li>박스 위쪽 = 과열 고점(추격 매수가 몰린 날이라 천장으로 씀), 박스 아래쪽 = 자동 반락 저점(매수가 마른 뒤 밀린 바닥이라 바닥으로 씀)</li><li>일봉 박스 59,100~74,800원, 주봉 박스 49,000~76,900원</li><li>무산선: 일봉 84,473원 위 종가 또는 74,800원 위 5봉 초과, 주봉 93,495원 위 종가 또는 76,900원 위 5봉 초과</li><li>박스 폭 목표(일봉 43,400원·주봉 21,100원)는 관행이며 이 저장소에서 검증한 값 아님</li><li>분석 기간: 일봉은 11/30 과열 고점부터 11봉, 주봉은 2026-01-12 과열 고점부터 49봉. 고정 기간이 아니라 박스가 시작된 날부터 잼. 일봉은 11/30에 박스를 새로 잡음(직전 박스 아래쪽 60,300원)</li></ul>
+<p>#### 국면 분석</p>
+<div class="table-wrap"><table><thead><tr><th>시간 단위</th><th>날짜</th><th>사건</th><th>뜻</th><th>이 날로 본 이유</th></tr></thead><tbody><tr><td>일봉</td><td>11/30</td><td>과열 고점 74,800원</td><td>상승 끝 추격 매수</td><td>봉 폭 평균 변동폭의 1.61배, 거래량 20봉 평균의 3.4배</td></tr><tr><td>일봉</td><td>12/8</td><td>자동 반락 59,100원</td><td>매수가 마르며 밀린 바닥</td><td>거래량 0.43배</td></tr><tr><td>주봉</td><td>2026-01-12</td><td>과열 고점 76,900원</td><td>상승 끝 추격 매수</td><td>봉 폭 2.1배, 거래량 0.48배</td></tr><tr><td>주봉</td><td>2026-02-16</td><td>자동 반락 49,000원</td><td>박스 아래쪽</td><td>거래량 0.48배</td></tr><tr><td>주봉</td><td>2026-06-01</td><td>약세 이탈 46,500원</td><td>박스 아래쪽을 종가로 깸</td><td>거래량 0.6배</td></tr><tr><td>주봉</td><td>2026-08-03</td><td>이탈 뒤 반등 42,950원</td><td>아래쪽이 저항으로 바뀌었는지 확인</td><td>거래량 1.66배</td></tr></tbody></table></div>
+<ul><li>일봉 A 단계(상승 멈춤): 과열 고점·자동 반락까지 나옴. 다음에 볼 것은 박스 위쪽 근처를 거래량이 줄어든 채 다시 찍는 재시험</li><li>주봉 D 단계(박스 아래로 이동): 다음에 볼 것은 박스 아래쪽 근처까지의 반등이 그 아래에서 멈추는지. 현재가 81,500원은 주봉 박스 위쪽 76,900원 위</li><li>시간 단위마다 다른 박스를 보므로 모순 아님. 주봉이 더 큰 흐름</li><li>이 절은 셋업과 다른 방향을 가리키나 계획은 바꾸지 않음</li></ul>
+<h4>엘리엇 파동</h4>
+<p class="note">엘리엇 파동: 추세는 다섯 번 오르내리며(1~5파) 진행하고 세 번(A~C파) 되돌린다고 보는 해석 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉·주봉 모두 파동 규칙을 지키는 번호 매김이 없어 파동을 세지 않음(차트 없음)</p><p>이 저장소 검증(2026-11-02)에서 파동 번호로 앞을 맞히는 우위가 확인되지 않아 해설용으로만 씀</p></aside>
+<h4>컨센서스</h4>
+<ul><li>배수·목표주가·이익 추정치·추정치 변화: 자료 없음(커버하는 애널리스트 정보 미제공). 밸류에이션 판정 불가</li><li>하락 성격: 52주 고점 대비 <span class="neg">-3.89%</span>라 가를 하락 없음</li><li>현금흐름(2025-12-31 결산): 영업 9,501만원 흑자, 잉여 -530억원. 설비투자 68억원 → 531억원 (<span class="pos">+684%</span>). 영업 적자가 아니라 설비투자가 앞선 적자 → 투자 회수 속도가 확인 항목</li><li>상승 여력: 119,412원은 피보나치 확장 기준이라 이익 추정과 무관. 컨센서스가 없어 이익·배수 분해 불가</li></ul>
+<h4>확인 캘린더</h4>
+<ul><li>12/14 15:30 오늘 종가: 74,800원 위 유지, 95,305원 돌파 여부</li><li>다음 실적일: 자료 없음. 그 이후 구간도 확인할 자료 없음</li></ul>
+<h4>비중과 최종 판정</h4>
+<ul><li>비중: 계좌의 8.0% (1% 리스크 역산, 13% 상한 아래)</li><li>도구 적합성: ATR이 주가의 7.91%로 8% 기준 바로 아래. 손절 폭 1.85 ATR이라 하루 움직임에 손절이 닿을 자리 아님</li><li>최종 판정: 대기. 95,305원 종가 돌파 시 매수, 손익비 <b class="rr">1:2.02</b> (손절 1.85 ATR), 119,412원에서 전량 매도 (목표 도달), 83,388원에서 전량 매도 (손절)</li><li>조건 미달 1개: 상대강도선 신고가</li></ul>
+</section>
+<section class="sec">
+<h3>킴코 리얼티 (KIM)</h3>
+<ul><li>12/11 뉴욕 세션 확정 종가 24.91달러 기준</li></ul>
+<aside class="callout danger"><span class="ct">손절·무효화 기준</span><p>24.40달러에서 전량 매도 (손절). 장중 저가 기준, 진입 후에만 유효. 아래 3단계와 별개로 작동</p><p>진입 후 24.75달러 종가 이탈 → 3거래일 내 회복 실패(또는 24.34달러 아래 종가) → 반등이 24.75달러에서 막히면 전량 매도 (시나리오 폐기). 장중 일시 이탈은 해당 없음</p><p>미진입 상태에서 24.50달러 종가 이탈 시 매수 계획 종료</p></aside>
+<h4>핵심 가격</h4>
+<div class="table-wrap"><table><thead><tr><th>기준선</th><th>가격</th><th>판정</th><th>지금</th></tr></thead><tbody><tr><td>회복선(진입)</td><td>24.75달러</td><td>눌림 지정가 매수</td><td><span class="neg">-0.64%</span> 아래 (0.39 ATR)</td></tr><tr><td>집행 손절</td><td>24.40달러</td><td>장중 저가 터치</td><td>미진입. 진입 후에만 유효</td></tr><tr><td>관망 종료 기준</td><td>24.50달러</td><td>일봉 종가 이탈</td><td><span class="neg">-1.65%</span> 아래 (0.99 ATR) · 손절 근거 구간(24.50~24.70달러) 하단</td></tr><tr><td>확인선</td><td>26.49달러 (박스 상단)</td><td>종가 돌파 후 되돌림 지지</td><td>미돌파 · <span class="pos">+6.38%</span> 위. 단기 회복선 25.55달러는 회복 대기</td></tr><tr><td>폐기선</td><td>21.89달러 (180봉 박스 하단)</td><td>이탈 후 3거래일 회복 실패(또는 21.48달러 아래 종가) + 반등에서 저항 확인</td><td><span class="neg">-12.12%</span> 아래 (7.28 ATR) · 실무상 작동하지 않음</td></tr></tbody></table></div>
+<div class="viz checks"><div class="v-chead"><span class="v-h">조건 점검</span><span class="v-cscore"><b>6</b>/9</span></div><div class="v-cbar"><span style="width:66.7%"></span></div><ul class="v-clist"><li class="no"><span class="v-cmark"></span><span class="v-cname">20일선 위</span><span class="v-cval">24.91달러</span><span class="v-cwant">현재가 &gt; 20일선(25.24달러)</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">이동평균 정배열</span><span class="v-cval">20일선 25.24 &gt; 50일선 24.77달러</span><span class="v-cwant">20일선 &gt; 50일선</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">200일선 위</span><span class="v-cval">200일선 24.06달러</span><span class="v-cwant">현재가 &gt; 200일선</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">52주 고점 대비</span><span class="v-cval"><span class="neg">-6.53%</span></span><span class="v-cwant"><span class="neg">-25%</span> 이내</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">지수 대비 20일 초과수익</span><span class="v-cval"><span class="pos">+4.77%</span></span><span class="v-cwant">0%보다 큼</span></li><li class="no"><span class="v-cmark"></span><span class="v-cname">상대강도선 신고가</span><span class="v-cval">60일 신고가 아님</span><span class="v-cwant">60일 신고가</span></li><li class="no"><span class="v-cmark"></span><span class="v-cname">거래량 강도</span><span class="v-cval">5일 평균이 20일 평균의 0.89배</span><span class="v-cwant">0.7배 아래(눌림형, 매물 마름)</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">박스 안쪽</span><span class="v-cval">중립</span><span class="v-cwant">분산 우위가 아님</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">손익비</span><span class="v-cval">4.87</span><span class="v-cwant">1 이상</span></li></ul><div class="v-cfail">미달 — 20일선 위 · 상대강도선 신고가 · 거래량 강도</div></div>
+<h4>대표 셋업</h4>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>셋업</td><td>눌림 매수 · 선취형(구조 미확인) · 평균회귀 (&quot;지지로 눌릴 때 산다&quot;). 승률이 높고 이익 폭이 작은 유형(일반적 성격)</td></tr><tr><td>진입</td><td>24.75달러. 24.72~24.77달러에 근거 4개 겹침: 스윙고점 + 50일선 + 피보나치 61.8% 되돌림(일봉) + 8봉 전 반응</td></tr><tr><td>손절</td><td>24.40달러 (진입 대비 <span class="neg">-1.41%</span>). 24.50~24.70달러(라운드피겨 + 피보나치 23.6% 되돌림(주봉) + 스윙저점) 바로 아래</td></tr><tr><td>목표</td><td>26.50달러 전량 매도, 단일 목표 (<span class="pos">+7.07%</span>). 박스 상단 + 라운드피겨, 25봉 전 반응</td></tr><tr><td>손익비</td><td><b class="rr">1:4.87</b> (손절 0.86 ATR). 손절이 이미 구조 아래라 구조적 손절 기준 값도 같음</td></tr></tbody></table></div>
+<ul><li>대표 선정: 손익비 × 근거 겹침이 앞섬. 25.55달러 돌파 후보는 돌파 확인형이지만 손익비 <b class="rr">1:1.01</b>이라 눌림 매수를 대표로 씀. 대가로 구조가 아직 증명되지 않은 자리에서 먼저 삼. 분할하면 손익비 <b class="rr">1:4.87</b> → <b class="rr">1:2.87</b>이라 단일 매도</li><li>26.50달러 = 확인선(박스 상단). 막히고 되밀리면 26.50달러에서 전량 매도 (목표 도달), 일봉 종가로 넘으면 상승 확정 → 새 셋업으로 다시 잡음</li></ul>
+<figure><a href="KIM_20261214.png" target="_blank" rel="noopener"><img src="KIM_20261214.png" alt="KIM 전략도" loading="lazy"></a><figcaption>KIM 전략도</figcaption></figure>
+<h4>무효화 3단계</h4>
+<ul><li>관찰: 진입 후 24.75달러 아래 종가 → 신규 매수만 중단, 손절 유지. 되돌아오면 속임수 하락일 수 있음</li><li>경고: 이탈 후 3거래일 안에 24.75달러 종가 회복 실패, 또는 그 전에 24.34달러 아래 종가(ATR 1배 추가 하락) 중 먼저 오는 쪽 → 반등 시 24.75달러 반응 확인</li><li>무효: 반등이 24.75달러에서 막히고 되밀림(지지→저항) → 전량 매도 (시나리오 폐기)</li><li>집행 손절 24.40달러는 단계와 무관하게 작동하며 경고 가격 24.34달러보다 위라 먼저 닿음. 장중 일시 이탈은 어느 단계도 아님</li><li>논지 점검: 폐기선 21.89달러가 7.28 ATR 아래라 가격 무효화로 쓸 수 없음. 2027-02-05 실적에서 내년 EPS 추정이 내려가고 목표주가 최저 23.00달러가 하향되면 계획 재검토</li></ul>
+<h4>세 시나리오</h4>
+<ul><li>상승 전환: 25.55달러 종가 회복 후 지지 → 26.49달러 종가 돌파. 이 계획은 26.50달러에서 전량 매도 (목표 도달)</li><li>횡보 지속: 21.89달러를 지키며 26.49달러 아래 박스 유지. 매물 소화 국면이며 부정 신호 아님. 추적: 지지 테스트 거래량(현재 혼조), 저점 절상(현재 절상), 상승봉 대 하락봉 거래량비(현재 0.98)</li><li>시나리오 폐기: 21.89달러 이탈 후 3거래일 회복 실패(또는 21.48달러 아래 종가) + 반등에서 저항 확인 → 재분산. 실무적으로는 그 전에 24.50달러 종가 이탈로 매수 계획 종료</li></ul>
+<h4>지지·저항과 구조</h4>
+<div class="table-wrap"><table><thead><tr><th>가격대</th><th>겹치는 근거</th></tr></thead><tbody><tr><td>26.49~26.50달러</td><td>박스 상단 + 라운드피겨, 25봉 전 반응 (목표·확인선)</td></tr><tr><td>25.50~25.60달러</td><td>라운드피겨 + 피보나치 78.6% 되돌림(일봉), 4봉 전 반응 (단기 회복선)</td></tr><tr><td>22.13~22.29달러</td><td>14회 반응 가격대(저항→지지 전환) + 피보나치 50% 되돌림(주봉)</td></tr><tr><td>21.74~21.89달러</td><td>박스 하단 + 10/8 스윙저점 (폐기선)</td></tr></tbody></table></div>
+<p><strong>박스</strong></p>
+<ul><li>180봉(약 9개월) 창, 21.89~26.49달러, 폭 11.09 ATR. 가격의 99.4%를 담음(90봉 창도 성립, 40봉 불성립). 조회 일봉 753개</li><li>직전 구간(19.84~23.52달러)에서 올라와 이 박스로 진입 → 재축적 또는 분산의 갈림길</li><li>박스 안쪽: 중립. 지지 테스트 거래량 3/27 1.0배 → 10/8 0.93배 → 10/19 0.88배 (혼조), 저점 절상, 상승봉 대 하락봉 거래량비 0.98</li></ul>
+<figure><a href="KIM_20261214_structure.png" target="_blank" rel="noopener"><img src="KIM_20261214_structure.png" alt="KIM 구조도" loading="lazy"></a><figcaption>KIM 구조도</figcaption></figure>
+<p><strong>되돌림</strong></p>
+<ul><li>일봉: 7/28 26.65달러 → 10/8 21.74달러 하락분을 되돌리는 중. 현재가 24.91달러는 61.8%(24.77달러)와 78.6%(25.60달러) 사이</li><li>주봉: 2025-04-07 17.93달러 → 2026-07-27 26.65달러 상승. 23.6% 되돌림 24.59달러가 손절 근거 구간 안</li></ul>
+<figure><a href="KIM_20261214_fib.png" target="_blank" rel="noopener"><img src="KIM_20261214_fib.png" alt="KIM 피보나치 집중도" loading="lazy"></a><figcaption>KIM 피보나치 집중도</figcaption></figure>
+<p><strong>신호일</strong></p>
+<ul><li>180봉 박스 기준으로는 속임수 하락·상승·강세·약세 신호가 없음. 국면 후보도 정하지 못함(평탄한 박스, 안쪽 중립)</li></ul>
+<figure><a href="KIM_20261214_wyckoff.png" target="_blank" rel="noopener"><img src="KIM_20261214_wyckoff.png" alt="KIM 신호일 집중도" loading="lazy"></a><figcaption>KIM 신호일 집중도</figcaption></figure>
+<h4>와이코프 분석</h4>
+<p class="note">와이코프: 큰 손이 물량을 모으는 박스(매집)와 넘기는 박스(분산)를, 박스 안에서 일어난 사건의 순서로 읽는 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉·주봉 모두 매집(바닥 다지기) 구도. 일봉은 작은 박스를 위로 벗어난 E 단계(상승 추세), 주봉은 박스가 막 생긴 A 단계(하락 멈춤)</p><p>일봉은 21.12달러 아래 종가, 주봉은 20.27달러 아래 종가면 구도 무산</p></aside>
+<p>#### 차트와 선 긋는 방법</p>
+<figure><a href="KIM_20261214_wyckoff_1d.png" target="_blank" rel="noopener"><img src="KIM_20261214_wyckoff_1d.png" alt="KIM 와이코프 일봉" loading="lazy"></a><figcaption>KIM 와이코프 일봉</figcaption></figure>
+<figure><a href="KIM_20261214_wyckoff_1wk.png" target="_blank" rel="noopener"><img src="KIM_20261214_wyckoff_1wk.png" alt="KIM 와이코프 주봉" loading="lazy"></a><figcaption>KIM 와이코프 주봉</figcaption></figure>
+<ul><li>박스 아래쪽 = 투매 저점(공포 매도가 끝난 자리라 바닥으로 씀), 박스 위쪽 = 자동 반등 꼭대기(매도가 마른 뒤 튄 반등의 끝이라 천장으로 씀)</li><li>일봉 박스 21.74~22.55달러, 주봉 박스 21.74~26.37달러</li><li>무산선: 일봉 21.12달러 아래 종가 또는 21.74달러 아래 5봉 초과, 주봉 20.27달러 아래 종가 또는 21.74달러 아래 5봉 초과</li><li>박스 폭 목표(일봉 23.36달러·주봉 31.00달러)는 관행이며 검증한 값 아님. 일봉 목표는 이미 넘음</li><li>분석 기간: 일봉은 10/8 투매 저점부터 46봉, 주봉은 10/5 투매 저점부터 10봉. 더 오래전에 시작된 분산 구도도 잡히지만 최근 박스를 씀</li></ul>
+<p>#### 국면 분석</p>
+<div class="table-wrap"><table><thead><tr><th>시간 단위</th><th>날짜</th><th>사건</th><th>뜻</th><th>이 날로 본 이유</th></tr></thead><tbody><tr><td>일봉</td><td>10/8</td><td>투매 저점 21.74달러</td><td>공포 매도가 몰린 날</td><td>봉 폭 1.24배, 거래량 0.93배. 거래량 급증·큰 봉이 없어 투매로 보기엔 약함</td></tr><tr><td>일봉</td><td>10/13</td><td>자동 반등 22.55달러</td><td>박스 위쪽</td><td>거래량 1.23배</td></tr><tr><td>일봉</td><td>10/15</td><td>강세 돌파 22.67달러</td><td>박스 위쪽을 종가로 넘음</td><td>거래량 1.0배</td></tr><tr><td>일봉</td><td>10/28</td><td>돌파 뒤 눌림 23.35달러</td><td>위쪽이 지지로 바뀌었는지 확인</td><td>거래량 1.46배</td></tr><tr><td>주봉</td><td>10/5</td><td>투매 저점 21.74달러</td><td>박스 아래쪽</td><td>봉 폭 0.63배, 거래량 0.95배. 투매로 보기엔 약함</td></tr><tr><td>주봉</td><td>11/2</td><td>자동 반등 26.37달러</td><td>박스 위쪽</td><td>거래량 1.78배</td></tr></tbody></table></div>
+<ul><li>일봉 E 단계: 투매 저점부터 돌파 뒤 눌림까지 나옴. 다음에 볼 것은 박스 위쪽(22.55달러) 아래로 다시 들어오지 않는지</li><li>주봉 A 단계: 다음에 볼 것은 박스 아래쪽 근처를 거래량이 줄어든 채 다시 찍는 재시험</li><li>두 시간 단위의 박스가 달라 모순 아님. 주봉이 더 큰 흐름이며 주봉 기준으로는 아직 박스 안</li></ul>
+<h4>엘리엇 파동</h4>
+<p class="note">엘리엇 파동: 추세는 다섯 번 오르내리며(1~5파) 진행하고 세 번(A~C파) 되돌린다고 보는 해석 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉·주봉 모두 규칙을 지키는 번호 매김이 2가지씩이라 하나로 정해지지 않음</p><p>이 저장소 검증(2026-11-02)에서 파동 번호로 앞을 맞히는 우위가 확인되지 않아 해설용으로만 씀</p></aside>
+<p>#### 차트와 선 긋는 방법</p>
+<figure><a href="KIM_20261214_elliott_1d.png" target="_blank" rel="noopener"><img src="KIM_20261214_elliott_1d.png" alt="KIM 엘리엇 일봉" loading="lazy"></a><figcaption>KIM 엘리엇 일봉</figcaption></figure>
+<figure><a href="KIM_20261214_elliott_1wk.png" target="_blank" rel="noopener"><img src="KIM_20261214_elliott_1wk.png" alt="KIM 엘리엇 주봉" loading="lazy"></a><figcaption>KIM 엘리엇 주봉</figcaption></figure>
+<ul><li>종가 기준으로 꺾인 점을 이은 선. 꺾였다고 보는 크기는 평균 변동폭의 2·3·4배 세 가지이며 둘 이상에서 같은 번호가 나와야 하나로 정해졌다고 봄</li><li>숫자는 파동 끝점, 점선은 진행 중인 파동, 색 띠는 관행적으로 멈추는 구간(검증 안 됨), 점선 가로선은 틀리는 선</li><li>규칙 세 개: 2파는 1파 출발점 아래(하락 파동이면 위)로 가지 않음, 3파는 가장 짧지 않음, 4파는 1파 구간과 겹치지 않음. 틀리는 선은 이 규칙에서 나옴</li><li>분석 기간: 일봉 7/27부터, 주봉 7/13부터</li></ul>
+<p>#### 국면 분석</p>
+<ul><li>일봉 후보 1: 하락 다섯 파동 중 3파 진행 중 → 보통 가장 길고 강한 파동 → 26.05달러 위 종가면 틀림</li><li>일봉 후보 2: 상승 다섯 파동 중 2파 진행 중 → 1파 상승 뒤 되돌림 → 21.85달러 아래 종가면 틀림</li><li>주봉 후보 1: 하락 다섯 파동 중 2파 진행 중 → 1파 하락 뒤 되돌림 → 26.12달러 위 종가면 틀림</li><li>주봉 후보 2: 하락 다섯 파동 중 3파 진행 중(기준 3개 중 1개만 일치) → 26.03달러 위 종가면 틀림</li><li>검증: 파동 번호가 하나로 정해진 주는 전체의 13~20%, 무작위 대비 우위는 설정에 따라 들쭉날쭉(z -0.25~1.97), 파동 길이 비율로 끝나는 시점을 맞힌 비율은 무작위와 같음(30.4% 대 30.5%)</li></ul>
+<h4>컨센서스</h4>
+<ul><li>배수: 후행 23.28배 / 선행 28.09배. 후행 EPS 1.07달러가 내년 추정 0.89달러보다 커서 선행이 더 높음. 추정 성장률 올해 <span class="pos">+11.81%</span>, 내년 <span class="pos">+6.83%</span></li><li>목표주가: 22명 · 최저 23.00 / 평균 27.35 / 최고 31.00달러 · 의견 매수. 현재가는 최저(<span class="neg">-7.67%</span>)와 평균(<span class="pos">+9.8%</span>) 사이</li><li>하락 성격: 52주 고점 대비 <span class="neg">-6.53%</span>. 내년 EPS 추정 90일 <span class="pos">+0.8%</span> / 30일 <span class="neg">-0.1%</span>로 정체, 올해 추정 90일 <span class="neg">-2.9%</span> / 30일 <span class="neg">-1.2%</span>로 하향 → 배수 수축이라 보기 어렵고 이익 추정 약화가 섞임</li><li>현금흐름(2025-12-31 결산): 영업 11.20억달러 흑자. 적자 없음</li><li>상승 여력: 26.50달러는 박스 상단 기준이라 이익 추정과 무관. 평균 목표 27.35달러는 내년 EPS의 30.85배로 현재 선행 28.09배 대비 배수 확장 전제</li></ul>
+<h4>확인 캘린더</h4>
+<div class="table-wrap"><table><thead><tr><th>날짜</th><th>이벤트</th><th>볼 것</th></tr></thead><tbody><tr><td>매 세션</td><td>24.75달러 눌림</td><td>지정가 체결 여부, 24.50달러 종가 유지</td></tr><tr><td>2027-02-05</td><td>실적 발표</td><td>내년 EPS 추정 방향, 목표주가 최저 23.00달러 변화</td></tr></tbody></table></div>
+<ul><li>다음 실적 이후 구간은 확인할 자료 없음</li></ul>
+<h4>비중과 최종 판정</h4>
+<ul><li>비중: 1% 리스크 역산값은 계좌의 69.3%이나 <mark>13% 상한 적용</mark>. 13%면 손절 시 손실은 계좌의 0.18%</li><li>도구 적합성: ATR이 주가의 1.67%로 8% 기준 아래. 다만 손절 폭 0.86 ATR이 하루 평균 변동폭(0.41달러)보다 좁아 논지와 무관한 하루 움직임에 체결될 수 있음</li><li>최종 판정: 대기. 24.75달러 눌림 매수, 손익비 <b class="rr">1:4.87</b> (손절 0.86 ATR), 26.50달러에서 전량 매도 (목표 도달), 24.40달러에서 전량 매도 (손절)</li><li>조건 미달 3개: 20일선 위 · 상대강도선 신고가 · 거래량 강도</li></ul>
+</section>
+<section class="sec">
+<h3>데이터 상태</h3>
+<ul><li>삼현: 오늘(12/14) 봉은 종가가 없어 12:00 시간별 마지막 체결가 81,500원으로 채워 분석. 확정 종가와 다를 수 있음</li><li>삼현: 목표주가·배수·이익 추정치·다음 실적일 자료 없음. 엘리엇 파동은 번호 매김이 없어 차트 없음</li><li>KIM: 설비투자 항목이 제공되지 않아 잉여현금흐름이 영업현금흐름과 같은 값으로 나옴. 리츠 실적 지표(FFO)는 제공되지 않아 EPS(회계 이익) 기준으로만 판단</li></ul>
+</section>
+<div class="gloss"><p class="note">ATR: 하루 평균 변동폭(삼현 6,449원, KIM 0.41달러).</p><p class="note">EPS: 주당순이익.</p><p class="note">피보나치 되돌림·확장: 직전 상승(하락) 폭의 일정 비율로 잡는 가격선.</p><p class="note">속임수 하락·상승: 지지선(저항선)을 잠깐 뚫고 곧 되돌아오는 움직임.</p></div>
+<p><a class="dl" href="report.md">Markdown 원문</a></p></div></body></html>
