@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>종목 발굴 리포트 · 2026-12-31</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#fff;--fg:#1c1c1a;--muted:#6b6b66;--line:#e3e3df;
+--accent:#2f6f4f;--accent-soft:#e8f1ec;--code:#f3f3f0;
+--pos:#1a7d4f;--neg:#c2402c;--hl:#fff3b8;--hl-fg:#3d3200;
+--danger:#c2402c;--danger-bg:#fdf1ee;--key:#2f6f4f;--key-bg:#eef5f1;
+--info:#5a6b86;--info-bg:#f0f3f8;--sec:#f5f5f3}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--panel:#1c1c1b;--fg:#e8e8e4;
+--muted:#9a9a93;--line:#2e2e2b;--accent:#7dc4a0;--accent-soft:#1e2a24;--code:#232322;
+--pos:#5fcf98;--neg:#f08b76;--hl:#4a3f10;--hl-fg:#ffe8a3;
+--danger:#f08b76;--danger-bg:#2b1c18;--key:#7dc4a0;--key-bg:#18241e;
+--info:#9db1d0;--info-bg:#1a1e26;--sec:#1a1a19}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;
+-webkit-text-size-adjust:100%}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 80px}
+a{color:var(--accent)}
+header.site{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
+header.site h1{font-size:19px;margin:0;letter-spacing:-.01em}
+header.site .sub{color:var(--muted);font-size:13px}
+.back{font-size:13px;text-decoration:none}
+.meta{color:var(--muted);font-size:13px;margin:0 0 18px}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);
+border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;margin-right:8px}
+h1.title{font-size:22px;line-height:1.3;margin:0 0 6px;letter-spacing:-.02em}
+.lede{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+border-radius:6px;padding:14px 16px;margin:0 0 22px;font-size:15px;font-weight:500}
+.lede .lbl{display:block;color:var(--muted);font-size:11px;font-weight:700;
+letter-spacing:.09em;text-transform:uppercase;margin-bottom:5px}
+h2{font-size:20px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:20px 0 8px}
+h4{font-size:15px;margin:20px 0 6px;color:var(--muted)}
+p{margin:0 0 12px}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin-bottom:5px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+figure{margin:20px 0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{color:var(--muted);font-size:13px;margin-top:7px;text-align:center}
+.table-wrap{overflow-x:auto;margin:0 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600}
+.missing{color:#b4553c;font-size:14px}
+.note{color:var(--muted);font-size:12px;line-height:1.55;margin:-2px 0 14px;opacity:.78}
+.sec{background:var(--sec);border-radius:6px;padding:2px 14px 6px;margin:0 0 12px}
+.sec>h2:first-child,.sec>h3:first-child{margin-top:12px}
+.gloss{background:var(--sec);border-radius:6px;padding:10px 14px;margin:0 0 12px}
+.gloss .note{margin:0 0 4px}
+.gloss .note:last-child{margin-bottom:0}
+.rr{font-size:1.06em;font-weight:800;font-variant-numeric:tabular-nums;
+white-space:nowrap;padding:1px 6px;border-radius:5px;
+color:var(--pos);background:var(--key-bg);box-shadow:inset 0 0 0 1px var(--pos)}
+.rr.low{color:var(--neg);background:var(--danger-bg);box-shadow:inset 0 0 0 1px var(--neg)}
+.pos{color:var(--pos);font-weight:600;font-variant-numeric:tabular-nums}
+.neg{color:var(--neg);font-weight:600;font-variant-numeric:tabular-nums}
+mark{background:var(--hl);color:var(--hl-fg);padding:0 3px;border-radius:3px}
+td strong,th strong{font-weight:700}
+.callout{border:1px solid var(--line);border-left:4px solid var(--info);
+background:var(--info-bg);border-radius:6px;padding:12px 15px;margin:0 0 18px}
+.callout .ct{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;
+text-transform:uppercase;color:var(--info);margin-bottom:6px}
+.callout p{margin:0 0 7px;font-size:14px}
+.callout p:last-child{margin-bottom:0}
+.callout.danger{border-left-color:var(--danger);background:var(--danger-bg)}
+.callout.danger .ct{color:var(--danger)}
+.callout.key{border-left-color:var(--key);background:var(--key-bg)}
+.callout.key .ct{color:var(--key)}
+.dl{display:inline-block;font-size:13px;text-decoration:none;border:1px solid var(--line);
+border-radius:6px;padding:6px 12px;margin-top:8px}
+.warn{background:var(--accent-soft);border:1px solid var(--line);border-radius:6px;
+padding:10px 14px;font-size:13px;color:var(--muted);margin:0 0 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters input{flex:1;min-width:160px;padding:8px 12px;border:1px solid var(--line);
+border-radius:6px;background:var(--panel);color:var(--fg);font-size:14px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);
+border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);
+border-color:var(--accent);font-weight:600}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:15px 17px;margin-bottom:11px;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--accent)}
+.card h2{font-size:17px;margin:0 0 5px;border:0;padding:0}
+.card .sum{color:var(--muted);font-size:14px;margin:0}
+.card .row{display:flex;align-items:center;gap:8px;margin-bottom:7px;flex-wrap:wrap}
+.card time{color:var(--muted);font-size:12px}
+.empty{color:var(--muted);text-align:center;padding:40px 0;font-size:14px}
+footer{color:var(--muted);font-size:12px;margin-top:44px;padding-top:14px;
+border-top:1px solid var(--line)}
+
+:root{--v-up:#1a7d4f;--v-trigger:#2f6f4f;--v-now:#1c1c1a;--v-down:#c98a2e;
+--v-buy:#3b74c4;--v-cancel:#c2402c;--v-bandup:rgba(26,125,79,.07);
+--v-banddn:rgba(194,64,44,.07);--v-fib:#7b55b8}
+@media (prefers-color-scheme:dark){:root{--v-up:#5fcf98;--v-trigger:#7dc4a0;
+--v-now:#e8e8e4;--v-down:#e0ac57;--v-buy:#6f9fe0;--v-cancel:#f08b76;
+--v-bandup:rgba(95,207,152,.09);--v-banddn:rgba(240,139,118,.09);--v-fib:#b79ae6}}
+.viz{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:14px 16px 12px;margin:0 0 16px}
+.viz .v-h{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.viz svg{width:100%;height:auto;display:block;overflow:visible}
+.viz.rail svg{max-width:700px}
+.v-scroll{overflow-x:auto}
+.v-rail{stroke:var(--line);stroke-width:2}
+.v-lead{fill:none;stroke:var(--line);stroke-width:1.1}
+.v-lead.ev{opacity:.7}
+.v-band.up{fill:var(--v-bandup)}
+.v-band.dn{fill:var(--v-banddn)}
+.v-nowline{stroke:var(--v-now);stroke-width:1;stroke-dasharray:2 4;opacity:.4}
+.v-dot{stroke:var(--panel);stroke-width:2}
+.v-dot.now{stroke-width:3}
+.v-ev{stroke:var(--muted);stroke-width:2;opacity:.75}
+.v-ev.calc{stroke-dasharray:3 2.5;opacity:.6}
+.v-ev.fib{stroke:var(--v-fib);stroke-dasharray:3 2.5;opacity:1}
+.v-evlab{font-size:11px;fill:var(--muted)}
+.v-evlab.fib .v-evname{fill:var(--v-fib);font-weight:600}
+.v-evnum{font-variant-numeric:tabular-nums;font-weight:700;fill:var(--fg);opacity:.75}
+.v-evbasis{font-size:9.5px;fill:var(--muted);opacity:.85}
+.halo{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.v-tag{font-size:12.5px;font-weight:700}
+.v-tag.now{fill:var(--fg)}
+.v-price{font-size:15px;font-weight:700;fill:var(--fg);font-variant-numeric:tabular-nums}
+.v-price.now{font-weight:800}
+.v-dist{font-size:11.5px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.v-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11px;color:var(--muted);
+margin:8px 0 0;line-height:1.5}
+.v-key{display:inline-flex;align-items:center;gap:5px}
+.v-key i{display:inline-block;width:16px;border-top:2px solid var(--muted);opacity:.75}
+.v-key.calc i{border-top-style:dashed}
+.v-key.fib i{border-top:2px dashed var(--v-fib);opacity:1}
+.v-key.fib{color:var(--v-fib)}
+.v-why{list-style:none;margin:9px 0 0;padding:9px 0 0;border-top:1px solid var(--line)}
+.v-why li{position:relative;padding-left:15px;margin-bottom:4px;font-size:12.5px;
+line-height:1.5;color:var(--muted)}
+.v-why li i{position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%}
+.v-why li b{color:var(--fg);font-weight:700;font-variant-numeric:tabular-nums}
+.v-brow{display:grid;grid-template-columns:150px 1fr 88px;gap:8px;align-items:center;
+margin-bottom:5px}
+.v-blab{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v-btrack{position:relative;height:17px;background:var(--code);border-radius:3px}
+.v-bzero{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--line)}
+.v-bar{position:absolute;top:3px;bottom:3px;border-radius:2px}
+.v-bar.pos{background:var(--pos)}
+.v-bar.neg{background:var(--neg)}
+.v-bval{font-size:13px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.v-bval.pos{color:var(--pos)}
+.v-bval.neg{color:var(--neg)}
+.v-bnote{grid-column:2/4;font-size:11px;color:var(--muted);margin:-3px 0 5px}
+.v-grow{display:grid;grid-template-columns:96px 1fr 152px;gap:10px;align-items:center;
+margin-bottom:9px}
+.v-glab{font-size:13px}
+.v-gtrack{position:relative;height:9px;border-radius:5px;
+background:linear-gradient(90deg,var(--neg) 0%,#c98a2e 34%,var(--muted) 50%,
+#6f9f5a 66%,var(--pos) 100%);opacity:.9}
+.v-gmove{position:absolute;top:-3px;height:15px;background:var(--fg);opacity:.16;
+border-radius:3px}
+.v-gprev{position:absolute;top:-1px;width:11px;height:11px;margin-left:-5px;
+border-radius:50%;border:2px solid var(--muted);background:var(--panel);opacity:.85}
+.v-gcur{position:absolute;top:-5px;width:19px;height:19px;margin-left:-9px;
+border-radius:50%;border:3px solid var(--fg);background:var(--panel)}
+.v-gnote{font-size:11px;color:var(--muted);margin:-4px 0 6px 106px}
+.v-gval{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-gval b{color:var(--fg);font-size:15px;margin-right:3px}
+.v-chead{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.v-cscore{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.v-cscore b{font-size:20px;color:var(--fg);font-weight:800}
+.v-cbar{height:5px;border-radius:3px;background:var(--code);overflow:hidden;margin:2px 0 10px}
+.v-cbar span{display:block;height:100%;background:var(--pos);border-radius:3px}
+.v-clist{list-style:none;margin:0;padding:0;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:2px 16px}
+.v-clist li{display:grid;grid-template-columns:13px 1fr auto;gap:7px;align-items:baseline;
+padding:3px 0;font-size:13px}
+.v-cmark{width:9px;height:9px;border-radius:50%;align-self:center}
+.v-clist li.ok .v-cmark{background:var(--pos)}
+.v-clist li.no .v-cmark{background:var(--neg)}
+.v-clist li.na .v-cmark{background:var(--line);box-shadow:inset 0 0 0 1px var(--muted)}
+.v-clist li.na{opacity:.6}
+.v-cname{color:var(--fg)}
+.v-clist li.no .v-cname{font-weight:700;color:var(--neg)}
+.v-cval{color:var(--muted);font-variant-numeric:tabular-nums;font-size:12px}
+.v-cwant{grid-column:2/4;color:var(--muted);font-size:11px;margin:-2px 0 2px}
+.v-cfail{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);
+font-size:12.5px;color:var(--neg);font-weight:600}
+.v-gleg{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);
+margin:2px 0 0 106px;max-width:calc(100% - 258px)}
+@media (max-width:620px){
+.viz.rail svg{min-width:540px;direction:ltr}
+.v-scroll{direction:rtl}
+.v-brow{grid-template-columns:104px 1fr 72px}
+.v-grow{grid-template-columns:78px 1fr 118px}
+.v-gleg{margin-left:88px;max-width:calc(100% - 196px)}
+.v-gnote{margin-left:88px}}
+</style>
+</head><body><div class="wrap"><header class="site"><a class="back" href="../../index.html">← 전체 리포트</a></header>
+<p class="meta"><span class="badge">종목 발굴</span>2026-12-31 12:03</p>
+<h1 class="title">종목 발굴 리포트 · 2026-12-31</h1>
+<div class="lede"><span class="lbl">한 줄 결론</span>한국: 후보 없음. 주도섹터 2개에서 81개를 훑었으나 1차 조건(거래대금·추세)을 통과한 종목이 없음; 아메리칸 헬스케어 리츠 (AHR): 대기. 67.23달러 일봉 종가 돌파 시 매수, 손익비 <b class="rr">1:7.97</b> (손절 1.50 ATR). 65.34달러에서 전량 매도 (손절), 미진입 상태에서 63.00달러 종가 이탈 시 매수 계획 종료. 목표 82.33달러는 겹치는 근거 없는 박스 폭 계산값이며 애널리스트 최고 목표 74.00달러보다 위. 조건 점검 7/9, 미달은 상대강도선 신고가·거래량 강도</div>
+<p class="note">아메리칸 헬스케어 리츠(AHR)는 미국·영국의 시니어 주거시설, 요양시설, 의료용 오피스 건물을 보유·운영하는 부동산투자신탁(리츠).</p>
+<section class="sec">
+<h3>시장 국면</h3>
+<ul><li>코스피 5,178이 200일 이동평균 6,478 아래 (<span class="neg">-20.07%</span>), 2026-10-13부터. 12/30 종가 기준</li><li>S&amp;P 500 7,331이 200일 이동평균 7,402 아래 (<span class="neg">-0.95%</span>), 2026-12-29부터. 12/30 종가 기준</li><li>두 시장 모두 200일선 아래. 이 저장소의 검증에서 200일선 아래 신규 진입은 낙폭을 키웠음(CLAUDE.md §6-6). 발굴 리포트는 규칙상 계획을 그대로 냄</li><li>주도섹터(지수 대비 20일 초과수익): 한국 자동차 <span class="pos">+18.69%</span> · AI전력기기 <span class="pos">+15.47%</span> / 미국 커뮤니케이션 <span class="pos">+4.24%</span> · 부동산 <span class="pos">+2.66%</span></li><li>한국 탈락 사유: 81개 중 거래대금 미달 43 · 추세 미달(현재가&gt;50일선&gt;200일선 아님) 30 · 우선주·중복 상장 6 · 이미 보고 있는 종목 1 · 52주 고점 대비 위치 벗어남 1 → 구조 판정까지 간 종목 0</li><li>미국: 200개 → 1차 통과 14 → 구조 판정 12 → 후보 3개(AHR·OMC·FWONK). 5개는 현재가 추격 비권장으로 빠짐</li></ul>
+</section>
+<section class="sec">
+<h3>아메리칸 헬스케어 리츠 (AHR)</h3>
+<ul><li>직전 뉴욕 세션(12/30) 확정 종가 64.67달러 기준</li><li>같은 종목의 과거 리포트 없음</li></ul>
+<aside class="callout danger"><span class="ct">손절·무효화 기준</span><p>65.34달러에서 전량 매도 (손절). 장중 저가 기준, 진입 후에만 유효. 아래 3단계와 별개로 작동</p><p>진입 후 67.23달러 종가 이탈 → 3거래일 내 회복 실패(또는 65.97달러 아래 종가) → 반등이 67.23달러에서 막히면 전량 매도 (시나리오 폐기). 장중 일시 이탈은 해당 없음</p><p>미진입 상태에서 63.00달러 종가 이탈 시 매수 계획 종료</p></aside>
+<h4>핵심 가격</h4>
+<div class="table-wrap"><table><thead><tr><th>기준선</th><th>가격</th><th>판정</th><th>지금</th></tr></thead><tbody><tr><td>회복선(진입)</td><td>67.23달러</td><td>일봉 종가 돌파</td><td><span class="pos">+3.96%</span> 위 (2.03 ATR)</td></tr><tr><td>집행 손절</td><td>65.34달러</td><td>장중 저가 터치</td><td>미진입. 진입 후에만 유효 · 진입가 대비 <span class="neg">-2.81%</span></td></tr><tr><td>관망 종료 기준</td><td>63.00달러</td><td>일봉 종가 이탈</td><td><span class="neg">-2.58%</span> 아래 (1.32 ATR) · 63.00~63.04달러 겹침 구간 하단</td></tr><tr><td>확인선</td><td>52.41달러</td><td>일봉 종가 돌파 후 되돌림 지지</td><td>돌파 완료 · 박스 상단 61.11달러는 맥락. 단기 회복선 51.14달러도 회복 완료</td></tr><tr><td>폐기선</td><td>46.01달러 (180봉 박스 하단)</td><td>이탈 후 3거래일 회복 실패(또는 44.75달러 아래 종가) + 반등에서 저항 확인</td><td>유지 중 · <span class="neg">-28.85%</span> 아래 (14.78 ATR), 실무상 작동하지 않음</td></tr></tbody></table></div>
+<div class="viz checks"><div class="v-chead"><span class="v-h">조건 점검</span><span class="v-cscore"><b>7</b>/9</span></div><div class="v-cbar"><span style="width:77.8%"></span></div><ul class="v-clist"><li class="ok"><span class="v-cmark"></span><span class="v-cname">20일선 위</span><span class="v-cval">64.67</span><span class="v-cwant">현재가 &gt; 20일선(63.04)</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">이동평균 정배열</span><span class="v-cval">20일선 63.04 &gt; 50일선 60.02</span><span class="v-cwant">20일선 &gt; 50일선</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">200일선 위</span><span class="v-cval">200일선 53.56</span><span class="v-cwant">현재가 &gt; 200일선</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">52주 고점 대비</span><span class="v-cval"><span class="neg">-3.1%</span></span><span class="v-cwant"><span class="neg">-25%</span> 이내</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">지수 대비 20일 초과수익</span><span class="v-cval"><span class="pos">+12.12%</span></span><span class="v-cwant">0%보다 큼</span></li><li class="no"><span class="v-cmark"></span><span class="v-cname">상대강도선 신고가</span><span class="v-cval">60일 신고가 아님</span><span class="v-cwant">60일 신고가</span></li><li class="no"><span class="v-cmark"></span><span class="v-cname">거래량 강도</span><span class="v-cval">최근 5일 최대 1.12배</span><span class="v-cwant">20일 평균의 1.3배 이상(돌파형)</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">박스 안쪽</span><span class="v-cval">중립</span><span class="v-cwant">분산 우위가 아님</span></li><li class="ok"><span class="v-cmark"></span><span class="v-cname">손익비</span><span class="v-cval">7.97</span><span class="v-cwant">1 이상</span></li></ul><div class="v-cfail">미달 — 상대강도선 신고가 · 거래량 강도</div></div>
+<ul><li>상대강도: S&amp;P 500 대비 초과수익 20일 <span class="pos">+12.12%</span> · 60일 <span class="pos">+33.83%</span> · 120일 <span class="pos">+23.94%</span>, 가중(0.45/0.30/0.25) <span class="pos">+21.59%</span>. 상대강도선 20일 기울기 <span class="pos">+12.24%</span>, 60일 신고가는 아님</li></ul>
+<h4>대표 셋업</h4>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>셋업</td><td>돌파 매수 · 돌파 확인형 · 모멘텀(저항을 돌파하면 그 방향이 이어진다). 자주 틀리고 소수가 크게 맞는 유형(일반적 성격이며 이 엔진에서 잰 값 아님)</td></tr><tr><td>진입</td><td>67.23달러 종가 돌파. 67.00~67.46달러에 근거 2개: 라운드피겨 · 피보나치 127.2% 확장(주봉)</td></tr><tr><td>손절</td><td>65.34달러 (진입 대비 <span class="neg">-2.81%</span>). 진입 아래 가까운 겹침 구간이 없어 진입 기준선에서 ATR의 1.5배 아래</td></tr><tr><td>목표</td><td>82.33달러 전량 매도, 단일 목표 (진입 대비 <span class="pos">+22.46%</span>). 위쪽에 겹침 구간이 없어 진입가에 박스 폭(46.01~61.11달러, 15.10달러)을 더한 값. 반응 이력·근거 겹침 없음</td></tr><tr><td>손익비</td><td><b class="rr">1:7.97</b> (손절 1.50 ATR). 손절이 구조적 손절 규칙(ATR 1.5배) 그대로라 구조적 손절 기준 값도 같음</td></tr></tbody></table></div>
+<ul><li>대표 선정: 손익비 7.97 × 돌파 확인형 × 진입 근거 2개, 상대강도·거래량 배수 1.05배(20일 초과수익 <span class="pos">+12.12%</span>, 돌파 구간 거래량 최대 1.12배에 그침). 눌림 후보는 손익비 <b class="rr">1:1.11</b>에 선취형(구조 미확인)이라 대표에서 뺌</li><li>손익비 7.97은 목표가 계산값이라서 나온 숫자. 목표 82.33달러는 애널리스트 16명 최고 목표 74.00달러보다 <span class="pos">+11.26%</span> 위이고, 그 사이 주봉 피보나치 161.8% 확장 71.72달러·78.61달러도 반응 이력 없는 계산선. 집행 정책상 목표는 엔진 값 그대로 둠</li><li>진입은 모멘텀, 집행은 구조적 손절 + 82.33달러 전량 매도. 진입~목표 11.96 ATR이지만 집행 정책상 트레일링 없음. 82.33달러 종가 돌파 후는 새 셋업으로 다시 잡음</li></ul>
+<figure><a href="AHR_20261231.png" target="_blank" rel="noopener"><img src="AHR_20261231.png" alt="아메리칸 헬스케어 리츠 전략도" loading="lazy"></a><figcaption>아메리칸 헬스케어 리츠 전략도</figcaption></figure>
+<h4>무효화 3단계</h4>
+<ul><li>관찰: 진입 후 67.23달러 아래 종가 → 신규 매수만 중단, 손절 유지. 되돌아오면 속임수 하락일 수 있음</li><li>경고: 이탈 후 3거래일 안에 67.23달러 종가 회복 실패, 또는 그 전에 65.97달러 아래 종가(ATR 1배 추가 하락) 중 먼저 오는 쪽 → 반등 시 67.23달러 반응 확인</li><li>무효: 반등이 67.23달러에서 막히고 되밀림(지지→저항) → 전량 매도 (시나리오 폐기)</li><li>집행 손절 65.34달러는 단계와 무관하게 작동. 장중 일시 이탈은 어느 단계도 아님</li><li>논지 점검: 폐기선 46.01달러가 14.78 ATR 아래라 실무상 작동하지 않음. 2027-02-26 실적에서 내년 EPS 추정 0.90달러가 더 내려가거나 영업현금흐름이 직전 결산 2.94억달러를 밑돌면 계획 재검토</li></ul>
+<h4>세 시나리오</h4>
+<ul><li>상승 전환: 67.23달러 종가 돌파(거래량 20일 평균 1.3배 이상 동반 여부 확인) → 되돌림에서 67.23달러 지지 → 82.33달러에서 전량 매도 (목표 도달)</li><li>횡보 지속: 63.00달러를 지키며 63~67달러 사이에 머묾. 매물 소화 국면이며 부정 신호 아님. 추적: 지지 테스트 거래량(테스트 2회뿐이라 추세 판정 안 됨), 저점 흐름(현재 절하), 상승봉 대 하락봉 거래량비(현재 0.9)</li><li>시나리오 폐기: 46.01달러 이탈 후 3거래일 회복 실패(또는 44.75달러 아래 종가) + 반등에서 저항 확인 → 재분산. 실무적으로는 그 전에 63.00달러 종가 이탈로 매수 계획 종료</li></ul>
+<h4>지지·저항과 구조</h4>
+<div class="table-wrap"><table><thead><tr><th>가격대</th><th>겹치는 근거</th></tr></thead><tbody><tr><td>82.33달러</td><td>박스 폭 계산값, 근거 없음 (목표)</td></tr><tr><td>67.00~67.46달러</td><td>라운드피겨 · 피보나치 127.2% 확장(주봉) (진입)</td></tr><tr><td>65.91~66.00달러</td><td>피보나치 161.8% 확장(일봉) · 라운드피겨. 현재가와 진입 사이</td></tr><tr><td>63.00~63.04달러</td><td>라운드피겨 · 20일선, 16봉 전 반응 (관망 종료 기준)</td></tr><tr><td>59.55~60.02달러</td><td>11/11 스윙고점 · 50일선, 13봉 전 반응</td></tr><tr><td>52.33~52.49달러</td><td>8회 반응 가격대(저항→지지 전환) · 스윙저점 (확인선)</td></tr><tr><td>51.01~51.45달러</td><td>11회 반응 가격대(저항→지지 전환) · 피보나치 23.6% 되돌림(주봉) · 78.6% 되돌림(일봉) (단기 회복선)</td></tr></tbody></table></div>
+<p><strong>박스</strong></p>
+<ul><li>180봉 창, 46.01~61.11달러, 폭 11.96 ATR. 가격의 90%를 담음(40·90봉 창은 불성립). 조회 일봉 727개</li><li>직전 구간(41.08~53.97달러)과 겹쳐 같은 횡보의 연장. 현재가는 박스 상단 위 <span class="pos">+5.83%</span></li><li>박스 안쪽: 중립. 지지 테스트 4/22 0.92배 → 6/8 1.52배(2회라 추세 없음), 저점 절하, 상승봉 거래량이 하락봉의 0.9배. 매집 근거로 쓸 관측 없음</li></ul>
+<figure><a href="AHR_20261231_structure.png" target="_blank" rel="noopener"><img src="AHR_20261231_structure.png" alt="아메리칸 헬스케어 리츠 구조도" loading="lazy"></a><figcaption>아메리칸 헬스케어 리츠 구조도</figcaption></figure>
+<p><strong>되돌림</strong></p>
+<ul><li>일봉: 10/8 49.25 → 11/11 59.55달러 상승분 기준. 23.6% 57.12달러 · 61.8% 53.18달러, 확장 127.2% 62.35달러는 이미 넘었고 161.8% 65.91달러가 바로 위</li><li>주봉: 2025-04-07 26.48 → 2026-07-27 58.70달러 상승분 기준. 127.2% 확장 67.46달러가 진입 구간, 161.8% 확장 78.61달러</li><li>주봉 44.81 → 58.70달러 상승폭을 10/5 49.25달러에서 이은 피보나치 161.8% 확장 71.72달러</li></ul>
+<figure><a href="AHR_20261231_fib.png" target="_blank" rel="noopener"><img src="AHR_20261231_fib.png" alt="아메리칸 헬스케어 리츠 피보나치 집중도" loading="lazy"></a><figcaption>아메리칸 헬스케어 리츠 피보나치 집중도</figcaption></figure>
+<p><strong>신호일</strong></p>
+<ul><li>12/4 61.99달러 강세 신호 → 12/9 61.83달러 속임수 상승 → 12/11 62.00 · 12/18 63.25 · 12/22 64.34달러 강세 신호 연속</li><li>국면 후보는 분산 쪽(박스 상단 부근 속임수 상승), 박스 안쪽은 중립. 이후 강세 신호 3회로 박스 상단 위에 자리 잡음</li></ul>
+<figure><a href="AHR_20261231_wyckoff.png" target="_blank" rel="noopener"><img src="AHR_20261231_wyckoff.png" alt="아메리칸 헬스케어 리츠 신호일 집중도" loading="lazy"></a><figcaption>아메리칸 헬스케어 리츠 신호일 집중도</figcaption></figure>
+<h4>와이코프 분석</h4>
+<p class="note">와이코프: 큰 손이 물량을 모으는 박스(매집)와 넘기는 박스(분산)를, 박스 안에서 일어난 사건의 순서로 읽는 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉(최근 250봉)·주봉(최근 156봉) 모두 추세 끝의 급락·급등 저점(고점)과 그 뒤 반등(반락)이 함께 나온 박스가 없어 국면을 판정하지 않음</p></aside>
+<ul><li>박스를 연 사건이 없으므로 선·분석 기간·국면을 내지 않음. 차트 없음</li><li>위 신호일 차트의 강세 신호·속임수 상승은 구조 엔진의 개별 신호이며 국면 판정이 아님</li></ul>
+<h4>엘리엇 파동</h4>
+<p class="note">엘리엇 파동: 추세는 다섯 번 오르내리며(1~5파) 진행하고 세 번(A~C파) 되돌린다고 보는 해석 방법.</p>
+<aside class="callout key"><span class="ct">한 줄 요약</span><p>일봉·주봉 모두 파동 규칙을 지키는 번호 매김이 없어 파동을 세지 않음</p><p>이 저장소 검증(2026-11-02)에서 파동 번호로 앞을 맞히는 우위가 확인되지 않아 해설용으로만 씀</p></aside>
+<ul><li>방법: 종가로 꺾인 점을 잡고, 꺾였다고 보는 크기는 평균 변동폭의 2·3·4배 세 가지. 셋 중 둘 이상에서 같은 번호가 나와야 정해졌다고 봄. 차트 없음</li><li>검증: 2026-11-02 검증(코스피·S&amp;P 500·나스닥·닛케이 주봉 종가)에서 번호가 하나로 정해진 주는 13~20%, 무작위 대비 우위는 설정에 따라 들쭉날쭉(z -0.25~1.97), 파동 길이 비율로 끝나는 시점을 맞힌 비율은 무작위와 같음(30.4% 대 30.5%)</li></ul>
+<h4>컨센서스</h4>
+<ul><li>배수: 후행 131.98배 / 선행 71.86배. 올해 EPS 성장률 <span class="pos">+48.92%</span>(후행 0.49 → 선행 0.90달러)로 격차 설명됨. 리츠는 FFO(운영자금) 배수로 보는 업종이라 PER은 참고용이며 CLI에 FFO 자료 없음</li><li>목표주가: 16명 · 최저 64.00 / 평균 68.75 / 최고 74.00달러. 현재가 64.67달러는 최저 목표 바로 위(<span class="pos">+1.05%</span>), 평균 아래. 진입가 67.23달러는 평균 아래, 목표 82.33달러는 최고보다 위</li><li>추정치 방향: 52주 고점 대비 <span class="neg">-3.1%</span>로 가를 하락 없음. 올해 EPS 90일 <span class="pos">+3.5%</span> / 30일 <span class="pos">+1.1%</span>(소폭 상향 진행 중). 내년 EPS 90일 0.0% / 30일 <span class="neg">-9.1%</span>(최근 한 달 0.99 → 0.90달러로 하향). 가격 상승이 내년 이익 상향과 함께 오지 않음</li><li>현금흐름(2025-12-31 결산): 영업 2.94억달러, 잉여 1.66억달러 흑자. 설비투자 0.92억 → 1.29억달러(<span class="pos">+39.8%</span>), 적자 없음. 1년 전 결산 값</li><li>상승 여력: 목표 82.33달러는 내년 EPS 0.90달러의 91.48배로 현재 선행 71.86배 대비 배수 확장 전제. 평균 목표 68.75달러는 76.39배, 최고 74.00달러는 82.22배로 셋 다 배수 확장에 기댐</li></ul>
+<h4>확인 캘린더</h4>
+<div class="table-wrap"><table><thead><tr><th>날짜</th><th>이벤트</th><th>볼 것</th></tr></thead><tbody><tr><td>2027-02-26</td><td>실적 발표</td><td>내년 EPS 추정치 하향(30일 <span class="neg">-9.1%</span>)이 이어지는지 · 영업현금흐름</td></tr></tbody></table></div>
+<ul><li>향후 5일 안에 잡힌 매크로 일정 없음. 다음 실적 이후 분기별 역풍은 확인할 자료 없음</li></ul>
+<h4>비중과 최종 판정</h4>
+<ul><li>비중: 1% 리스크 역산 시 계좌의 35.5% → 13% 상한 적용, 계좌의 13%. 65.34달러 손절 시 계좌 손실 <span class="neg">-0.37%</span></li><li>도구 적합성: ATR이 주가의 1.95%로 8% 기준 아래. 손절 폭 1.50 ATR</li><li>최종 판정: 대기. 67.23달러 종가 돌파 시 매수, 손익비 <b class="rr">1:7.97</b> (손절 1.50 ATR), 82.33달러에서 전량 매도 (목표 도달), 65.34달러에서 전량 매도 (손절)</li><li>조건 점검 7/9, 미달 2개: 상대강도선 신고가 · 거래량 강도(돌파 구간 거래량 최대 1.12배). 돌파일에 거래량이 20일 평균의 1.3배를 넘는지 확인. 목표가 근거 없는 계산값이고 내년 EPS가 최근 한 달 <span class="neg">-9.1%</span> 하향된 점은 손익비 숫자보다 무겁게 볼 것</li></ul>
+</section>
+<section class="sec">
+<h3>데이터 상태</h3>
+<ul><li>한국: 구조 판정까지 간 종목이 없어 종목 절 없음</li><li>아메리칸 헬스케어 리츠: 와이코프·엘리엇 모두 일봉·주봉 판정 안 됨. 내년 EPS 추정치는 최저·평균·최고가 모두 0.90달러로 한 값뿐. 리츠 핵심 지표인 FFO 자료 없음. 현금흐름은 2025-12-31 결산 값</li><li>시장 국면은 12:00 발굴 파일 값 그대로(두 시장 12/30 기준)</li></ul>
+</section>
+<div class="gloss"><p class="note">ATR: 하루 평균 변동폭(아메리칸 헬스케어 리츠 1.26달러).</p><p class="note">EPS: 주당순이익.</p><p class="note">PER: 주가를 주당순이익으로 나눈 배수.</p><p class="note">FFO: 리츠의 순이익에 부동산 감가상각을 더한 운영자금.</p><p class="note">피보나치 되돌림·확장: 직전 상승의 몇 %를 반납했는지(되돌림), 상승폭을 몇 배 이어 갔는지(확장)로 잡는 가격선.</p><p class="note">속임수 상승·하락: 저항선(지지선)을 잠깐 뚫고 곧 되돌아오는 움직임.</p></div>
+<p><a class="dl" href="report.md">Markdown 원문</a></p></div></body></html>
